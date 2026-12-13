@@ -1,0 +1,2280 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#fffcf6">
+<title>喵学英语 · 随时学一点</title>
+<link rel="icon" href="data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSIwIDAgODAgNzYiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgZmlsbD0iI2ZmYjEzYiIgc3Ryb2tlPSIjM2YyOTFkIiBzdHJva2Utd2lkdGg9IjUiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI+CjxwYXRoIGQ9Ik04IDMzIDkgMTBROSA0IDE1IDdMMzAgMTZRNDAgMTMgNTAgMTZMNjUgN1E3MSA0IDcxIDEwTDcyIDMzUTkwIDcwIDQwIDcwVDggMzNaIi8+CjxwYXRoIGQ9Ik0xMCA1MVExMiA0MyAyMyA0M1E0MCAzMiA1NyA0M1E2OCA0MyA3MCA1MVE3MCA2NyA0MCA2N1QxMCA1MSIgZmlsbD0iI2ZmZjhlOCIgc3Ryb2tlPSJub25lIi8+CjxwYXRoIHN0cm9rZT0iI2Y0NzkyMSIgc3Ryb2tlLXdpZHRoPSIzLjYiIGQ9Im0zNCAxOSAxIDRtNS00djZtNi02LTEgNCIvPgo8cGF0aCBzdHJva2Utd2lkdGg9IjYiIGQ9Ik0yNSAzN3YzbTMwLTN2MyIvPgo8cGF0aCBkPSJNMzMgNDhxNCA1IDctMSAzIDYgNyAxIiBmaWxsPSJub25lIiBzdHJva2Utd2lkdGg9IjMuMyIvPgo8cGF0aCBzdHJva2U9IiNmZTkyNmUiIHN0cm9rZS13aWR0aD0iNCIgZD0iTTE4IDQ4aDVtMzQgMGg1Ii8+Cjwvc3ZnPgo=">
+<style>:root{
+ --ink:#302b27;--muted:#7c7770;--orange:#ff702d;--accent:#ec5f1e;--paper:#fcfbf8;--line:#eeeae4;
+ color:var(--ink);background:var(--paper);
+ font:16px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei","Noto Sans CJK SC",sans-serif;
+ -webkit-text-size-adjust:100%
+}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+body,h1,h2,h3,p{margin:0}
+h1,h2,h3,b,strong{line-height:1.4;font-weight:750}
+h1{font-size:28px}h2{font-size:23px}h3{font-size:18px}
+p{color:var(--muted)}
+img,svg{display:block;flex-shrink:0}
+a,button,input{color:inherit;font:inherit;text-decoration:none}
+a,button,summary{touch-action:manipulation;cursor:pointer}
+button{border:none;padding:0;background:none}
+button:disabled{cursor:default}
+a,button{transition:background .16s,transform .16s,box-shadow .16s,color .16s}
+a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid #ffab51;outline-offset:4px}
+a:active,button:enabled:active{transform:translateY(2px)}
+.wrap{width:min(1120px,90%);margin:0 auto}
+header{background:#fff;border-bottom:1px solid var(--line)}
+.bar,.user,nav,nav a,.brand,.streak,.primary,.secondary,.more,.actions,.actions span,.heading,.top,.row,.status,.tool,.completion,.tabs,.studyTop,.tip b,.feedback b,.option,summary,.grades a,.scoreList a{display:flex;align-items:center}
+.bar{height:78px;justify-content:space-between}
+.brand{font-size:24px;font-weight:900;letter-spacing:.5px;color:#352920;gap:9px;-webkit-text-stroke:.55px}
+.brand img{width:47px}
+nav{height:100%;gap:clamp(6px,1.7vw,32px)}
+nav a{position:relative;gap:8px;font-size:16px;font-weight:600;color:#716e6b;padding:9px 14px;border-radius:14px}
+nav a.active{color:var(--accent);background:#fff0e5}
+.user{gap:22px}
+.streak{gap:5px;font-weight:700;color:#f46623;background:#fff4e7;border-radius:30px;padding:6px 13px 6px 9px}
+.user img{width:42px;border-radius:50%;overflow:hidden}
+main.wrap{padding-top:32px;padding-bottom:60px}
+.hero{height:clamp(235px,22vw,276px);background:#ffedc3;position:relative;isolation:isolate;overflow:hidden;border-radius:26px;display:flex;align-items:center}
+.hero:before,.hero:after{content:"";position:absolute;inset:0;z-index:-2}
+.hero:before{background:linear-gradient(to right,#fff0cd 0%,#ffe8b000 75%),linear-gradient(to right,#fffb 1.3px,transparent 1.3px),linear-gradient(to bottom,#fffb 1.3px,transparent 1.3px),#ffe5a8;background-size:auto,34px 34px,34px 34px,auto;opacity:.68}
+.hero:after{inset:auto -10% -48% 30%;height:70%;background:#ffdb8d;transform:rotate(-5deg);border-radius:50%;opacity:.7}
+.heroArt{position:absolute;width:48%;max-height:98%;right:2%;bottom:1%;z-index:-1}
+.trail{position:absolute;width:20%;left:35%;bottom:11%;z-index:-1}
+.copy{padding-left:5.1%;padding-bottom:2px}
+.copy h1{font-size:clamp(31px,3.1vw,42px);font-weight:900;letter-spacing:1px;color:#392719;position:relative;width:fit-content;-webkit-text-stroke:.9px}
+.copy h1 svg{position:absolute;width:.8em;right:-.95em;top:0}
+.copy p{margin:10px 0 27px;color:#785232;font-size:18px;font-weight:500;letter-spacing:.3px}
+.actions{gap:18px}
+.actions span,.retest{font-size:15px;font-weight:500;color:#90653b;gap:6px}
+.primary,.secondary{justify-content:center;width:fit-content;border-radius:14px;gap:12px;font-size:16px;font-weight:700;line-height:1.4;min-height:48px;padding:10px 23px;flex-shrink:0}
+.primary{color:white;background:var(--orange);box-shadow:0 3px #e45b1a}
+.primary:disabled{background:#d6d3ce;box-shadow:0 3px #cbc7c0}
+.secondary{background:white;border:1px solid #e3ded7;box-shadow:0 2px #eeeae4}
+.hero .primary{min-height:53px;font-size:19px;min-width:176px;border-radius:17px;gap:19px;box-shadow:0 4px #e55b14}
+.heading{justify-content:space-between;margin:34px 0 18px}
+.heading h2{display:flex;align-items:center;gap:11px;letter-spacing:.4px;-webkit-text-stroke:.45px}
+.heading h2:before{content:'';display:block;width:6px;height:22px;border-radius:5px;background:#ff823c}
+.more{color:var(--muted);font-size:15px;gap:3px;width:fit-content}
+.courses,.tools,.list,.grades,.options,.groups,.scoreList{display:grid;gap:20px}
+.courses{grid-template-columns:repeat(4,minmax(0,1fr))}
+.t0{--base:#e0f6e9;--dark:#206347;--tone:#45b582;--rim:#bce7d1}
+.t1{--base:#e2f1ff;--dark:#22568f;--tone:#5a9ce6;--rim:#c3def6}
+.t2{--base:#fff1cf;--dark:#894713;--tone:#fba63a;--rim:#f6dda6}
+.t3{--base:#eee7ff;--dark:#5a4292;--tone:#9876e0;--rim:#dcd0f7}
+.tile,.banner,.num{background:var(--base);color:var(--dark)}
+.tile{position:relative;overflow:hidden;border-radius:21px;padding:23px 22px;height:182px;border:1px solid var(--rim);box-shadow:0 3px var(--rim)}
+.tile h3{font-size:22px;font-weight:800;letter-spacing:.3px;-webkit-text-stroke:.4px}
+.tile p{font-size:14px;margin-top:5px;color:inherit;opacity:.83}
+.tile img{position:absolute;right:3%;bottom:24%;width:42%;max-width:112px}
+.completion{gap:12px;position:absolute;bottom:20px;left:22px;right:22px;font-size:14px;font-weight:600}
+.meter{height:8px;flex:1;border-radius:10px;background:#ebe7e1;overflow:hidden}
+.meter i{display:block;height:100%;background:var(--tone,var(--orange));border-radius:10px}
+.completion .meter,.banner .meter{background:color-mix(in srgb,var(--tone) 22%,var(--base))}
+.tools{grid-template-columns:repeat(3,minmax(0,1fr))}
+.panel{background:#fff;border:1px solid #ece8e2;border-radius:19px;box-shadow:0 3px 0 #f1eee9}
+.tool{padding:24px;gap:18px}
+.tool img{width:55px}
+.tool svg,.row>svg,summary>svg,.grades a>svg,.scoreList a>svg{color:#ada8a3}
+.tool svg{margin-left:auto}
+.tool h3{font-size:19px}
+.tool p,.row p{font-size:14px;margin-top:5px}
+@media(hover:hover){
+ .primary:enabled:hover,a.primary:hover{background:#ff802e}
+ nav a:hover,.more:hover,.retest:hover,.status:hover,.grades a:hover,.scoreList a:hover{color:#e95c17}
+ .tile:hover,.tool:hover,a.row:hover,.user button:hover{transform:translateY(-3px)}
+ .secondary:hover,.option:not(:disabled):hover{border-color:#ffb38b}
+}
+.heroArt{max-height:92%;right:2%;bottom:3%}
+.trail{left:34.2%;width:18%}
+main.narrow,.study{width:min(740px,90%);margin:0 auto}
+.top{gap:12px;margin-bottom:25px}
+.round,.num,.speaker,.option b,.tag{display:inline-flex;align-items:center;justify-content:center;flex-shrink:0}
+.round,.speaker{border-radius:50%;width:44px;height:44px;background:white;border:1px solid var(--line)}
+.row{padding:20px 24px;gap:16px}
+.row>.primary{margin-left:auto}
+.list{gap:14px}
+.status{margin-left:auto;flex-shrink:0;color:var(--accent);font-size:15px;font-weight:600;gap:4px}
+.num{height:48px;width:48px;font-size:18px;font-weight:700;border-radius:14px}
+.banner{padding:14px 26px;display:flex;align-items:center;gap:16px;border-radius:20px}
+.banner>div{flex:1}
+.banner img{width:130px}
+.banner p{color:inherit;margin:6px 0 12px}
+.exam{margin-top:20px}
+.list .exam{margin-top:0}
+.exam img{width:42px}
+.hint{margin:18px 0;color:var(--muted);font-size:15px}
+.tabs{gap:8px;margin-bottom:18px}
+.tabs a{padding:9px 20px;border-radius:12px;font-weight:600;color:var(--muted);text-align:center}
+.tabs a.chosen{color:#b84711;background:#ffe8d8}
+.wide{width:100%;margin-bottom:26px}
+.empty{padding:60px 15px;text-align:center;color:var(--muted)}
+.empty img{width:76px;margin:0 auto 20px}
+.empty h2{color:var(--ink);margin-bottom:10px}
+.empty .primary,dialog img{margin:22px auto 0}
+.study{padding:36px 0 60px}
+.studyTop{gap:18px;font-size:19px;margin-bottom:22px}
+.studyTop span{margin-left:auto;color:var(--muted);font-size:16px}
+.studyTitle{margin:35px 0 20px}
+.studyTitle p{margin-top:5px}
+.flash,.question{overflow-wrap:anywhere}
+.flash{padding:34px}
+.flash h2{font-size:30px;margin-top:25px}
+.flash>p{margin:12px 0 36px;font-size:18px;color:#6e6860}
+.speaker{background:#fff1df;border:0;color:var(--accent);width:50px;height:50px}
+.playing{background:var(--orange);color:white}
+.tip,.feedback{background:#fff5df;line-height:1.8;border-radius:16px;padding:20px 22px}
+.tip b,.feedback b{gap:5px;margin-bottom:7px;color:#a95b15}
+.foot{margin:26px 0 0;justify-content:flex-end}
+.foot>*{min-width:120px}
+.question{padding:38px 0 0}
+.tag{background:#ffeddc;color:#b5450e;padding:4px 12px;font-size:14px;font-weight:600;border-radius:9px;white-space:nowrap}
+.question h2{margin:16px 0 26px;font-size:25px;line-height:1.5}
+.options{gap:14px}
+.option{border:2px solid #ebe7df;border-radius:16px;background:white;padding:15px 18px;gap:15px;text-align:left;line-height:1.5;font-size:18px}
+.option b{width:34px;height:34px;border-radius:11px;background:#f5f3ef;font-size:16px}
+.option svg{margin-left:auto}
+.option.selected{border-color:var(--orange);background:#fff5e9}
+.option.selected b{background:var(--orange);color:white}
+.option.right{background:#e4f9ed;border-color:#52b88b;color:#1f7551}
+.option.right b{background:#48b282;color:#fff}
+.feedback{margin-top:24px;background:#ffebe7}
+.feedback b,.red,.redTag{color:#c9472c}
+.redTag{background:#ffebe7}
+.option.wrong{border-color:#e5664f;background:#ffebe7;color:#b43f22}
+.option.wrong b{background:#e5664f;color:#fff}
+.feedback.good,.greenTag{background:#e4f9ed}
+.green,.good b,.greenTag{color:#187554}
+.result{text-align:center;padding:28px;margin-bottom:22px}
+.result h2{margin:19px auto 12px}
+.score{color:var(--accent);font-size:54px;line-height:1.3;font-weight:800}
+.score small{font-size:20px}
+.result .actions{margin-top:26px;justify-content:center}
+.result .actions .primary+.primary{background:white;box-shadow:none;color:#a84413}
+.groups{grid-template-columns:repeat(4,1fr);margin:24px auto 18px;gap:6px}
+.groups div{font-size:14px;color:var(--muted)}
+.groups div+div{border-left:1px solid var(--line)}
+.groups b{display:block;font-size:20px;color:var(--ink);margin-top:7px}
+.stats{background:#fff0ce;border:none;box-shadow:none}
+.stats h2{margin-top:0}
+.stats .groups{margin-bottom:0}
+.stats .groups div{border-color:#ebd7ac;color:#846244}
+.grades,.scoreList{grid-template-columns:repeat(2,1fr);padding:12px;gap:0 18px}
+.grades a,.scoreList a{padding:13px;gap:9px}
+.grades a img{width:50px}
+.grades a span,.scoreList b{margin-left:auto}
+.scoreList a{text-align:left;font-size:15px}
+summary{padding:20px 22px;gap:14px;list-style:none;overflow-wrap:anywhere}
+summary::-webkit-details-marker{display:none}
+summary>svg{margin-left:auto}
+details[open] summary>svg{transform:rotate(90deg)}
+.explain{border-top:1px solid var(--line);margin:0 22px;padding:14px 0 20px;overflow-wrap:anywhere}
+.explain p{font-weight:600;margin:6px 0}
+.explain>div,.explain a{margin-top:12px}
+.error small{margin-left:12px;color:var(--muted)}
+.error h3{margin-top:12px}
+dialog{width:min(370px,90%);border:0;box-shadow:0 18px 60px #251e192b;border-radius:24px;padding:26px;color:inherit}
+dialog::backdrop{background:#231b155c}
+dialog h2{text-align:center}
+dialog p{font-size:14px;margin:12px 0 22px}
+dialog img{width:64px;margin-bottom:20px}
+dialog input{display:block;margin-top:6px;padding:12px;border-radius:10px;border:1px solid #d9d2c8;width:100%}
+dialog .actions>*{flex:1}
+#toast{position:fixed;z-index:11;max-width:90%;width:max-content;left:50%;bottom:16%;transform:translate(-50%,18px);transition:.18s;background:#342d28;color:#fff;padding:12px 22px;border-radius:14px;opacity:0;pointer-events:none}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+@media(min-width:901px) and (max-height:800px){
+ .bar{height:70px}
+ main.wrap{padding-top:24px}
+ .hero{height:236px}
+ .heading{margin:25px 0 14px}
+ .tile{height:162px}
+ .tile img{width:38%}
+ .tool{padding:19px 22px}
+}
+@media(max-width:1100px){
+ nav{gap:4px}
+ nav a{padding:10px}
+ .tile{padding:18px 15px;height:162px}
+ .tile img{width:39%;right:2%;bottom:22%}
+ .tile p{font-size:13px}
+ .completion{left:15px;right:15px;bottom:16px}
+ .courses,.tools{gap:14px}
+ .copy p{font-size:16px}
+ .tool{gap:11px;padding:20px 15px}
+ .tool img{width:46px}
+ .trail{width:15%;left:36%}
+}
+@media(max-width:920px){
+ .wrap{width:93%}
+ nav a{gap:5px;padding:9px;font-size:15px}
+ nav a svg{display:none}
+ .bar{height:70px}
+ .brand{font-size:21px}
+ .brand img{width:40px}
+ .user{gap:12px}
+ .hero{height:216px}
+ .heroArt{right:1%;width:49%}
+ .trail{width:13%;left:39%}
+ .tile h3{font-size:19px}
+ .tile p{font-size:12px}
+ .completion{font-size:12px;gap:8px}
+ .tile img{bottom:20%;width:43%}
+ .tool h3{font-size:17px}
+ .tool p{font-size:13px}
+ .tool img{width:40px}
+ .copy{padding-left:4%}
+ .copy h1{font-size:29px}
+ .copy p{margin:7px 0 22px}
+ .hero .primary{min-width:150px;font-size:17px;min-height:46px}
+ .actions{gap:12px}
+}
+@media(max-width:750px){
+ .wrap,main.narrow,.study{width:calc(100% - 36px)}
+ .bar{height:64px}
+ .brand{font-size:20px;gap:6px}
+ .brand img{width:37px}
+ .user img{width:35px}
+ .streak{font-size:14px;padding:4px 10px 4px 6px;gap:3px}
+ .streak svg{width:20px}
+ nav{position:fixed;bottom:0;z-index:10;left:0;right:0;background:white;height:auto;border-top:1px solid var(--line);padding:7px 5px calc(env(safe-area-inset-bottom) + 6px);justify-content:space-around;box-shadow:0 -3px 17px #3f301706}
+ nav a{font-size:11px;gap:4px;flex-direction:column;justify-content:center;padding:3px 0;flex:1}
+ nav a svg{display:block;width:23px;height:23px}
+ nav a.active{background:none}
+ main.wrap{padding-top:18px;padding-bottom:calc(95px + env(safe-area-inset-bottom))}
+ .heading{margin:25px 0 14px}
+ .heading h2{font-size:19px;gap:8px;-webkit-text-stroke:.3px}
+ .heading h2:before{height:18px;width:5px}
+ .more{font-size:13px;gap:0}
+ .more svg{width:16px}
+ .courses{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 12px}
+ .tile{border-radius:17px;height:143px;padding:14px}
+ .tile img{width:44%;max-width:95px;right:2%;bottom:20%}
+ .completion{bottom:12px;right:14px;left:14px}
+ .completion .meter{height:6px}
+ .tools{gap:10px}
+ .tool{flex-direction:column;gap:7px;text-align:center;padding:13px 4px;border-radius:16px}
+ .tool>svg{display:none}
+ .tool h3{font-size:15px}
+ .tool p{margin-top:3px;font-size:11px}
+ .tool img{width:39px}
+ .hero{border-radius:20px;height:180px}
+ .hero:before{background-size:auto,22px 22px,22px 22px,auto}
+ .trail{display:none}
+ .heroArt{right:-1%;width:51%}
+ .copy h1{font-size:24px}
+ .copy p{font-size:13px}
+ .hero .primary{min-height:42px;min-width:126px;padding:8px 14px;font-size:16px;gap:10px;border-radius:13px;box-shadow:0 3px #e55b14}
+ .actions span,.retest{font-size:12px;gap:4px}
+ .actions span svg{width:14px}
+ h1{font-size:23px}h2{font-size:20px}h3{font-size:16px}
+ .top{gap:8px;margin-bottom:18px}
+ .round{width:38px;height:38px}
+ .round svg{width:20px}
+ .panel{border-radius:16px}
+ .row{gap:9px;padding:15px 12px}
+ .row p{font-size:12px;margin-top:3px}
+ .row h3{font-size:15px}
+ .num,.exam img{height:38px;width:38px;font-size:15px;border-radius:11px}
+ .status{font-size:13px;gap:2px}
+ .row>svg{width:15px}
+ .hint{font-size:14px}
+ .tabs{gap:4px;margin-bottom:15px}
+ .tabs a{font-size:14px;padding:9px 0;flex:1}
+ .switch a{padding:10px 16px}
+ .banner{padding:14px;gap:12px}
+ .banner img{width:88px}
+ .banner h2{font-size:18px}
+ .banner p{font-size:14px}
+ .study{padding:20px 0 calc(36px + env(safe-area-inset-bottom))}
+ .studyTop{margin-bottom:16px;font-size:16px;gap:12px}
+ .studyTop span{font-size:14px}
+ .studyTitle,.question{margin:26px 0 18px;padding:0}
+ .flash{padding:20px}
+ .flash h2{font-size:24px;margin-top:20px}
+ .flash p{font-size:16px;margin-bottom:26px}
+ .tip,.feedback{font-size:15px;padding:16px}
+ .primary,.secondary{padding:10px 16px;gap:6px;border-radius:12px}
+ .row .primary{font-size:14px;min-height:40px;padding:8px 10px}
+ .row .primary svg{width:18px}
+ .foot>*{min-width:90px}
+ .foot .primary{flex:1}
+ .question h2{font-size:20px;margin:14px 0 20px}
+ .option{font-size:16px;padding:11px 12px;gap:12px}
+ .options{gap:11px}
+ .option b{width:31px;height:31px}
+ .result{padding:22px 12px}
+ .result h2{font-size:18px}
+ .result p{font-size:14px}
+ .result .actions{gap:8px}
+ .groups{gap:2px}
+ .groups div{font-size:12px}
+ .groups b{font-size:17px}
+ .grades,.scoreList{grid-template-columns:1fr;padding:6px}
+ .grades a{padding:9px}
+ .grades a img{width:40px}
+ .scoreList a{padding:9px}
+ summary{padding:16px;gap:10px;font-size:15px}
+ .explain{margin:0 16px;font-size:15px}
+ .tag{font-size:13px;padding:4px 9px}
+}
+@media(max-width:540px){
+ .hero{height:clamp(177px,45vw,205px)}
+ .copy{padding-left:5%}
+ .copy h1{font-size:clamp(20px,5.55vw,27px);letter-spacing:0;-webkit-text-stroke:.55px}
+ .copy p{font-size:clamp(12px,3.35vw,15px);max-width:45vw;letter-spacing:0;margin:7px 0 15px;text-wrap:balance}
+ .heroArt{width:69%;right:-13%;bottom:5%}
+ .hero .actions{gap:11px}
+ .hero .primary{min-width:118px;min-height:39px;font-size:15px}
+ .hero .actions span,.retest{display:none}
+ .tile img{width:42%;bottom:22%;right:1%}
+ .tile p{margin-top:3px}
+ .tile h3{font-size:18px}
+}
+@media(max-width:370px){
+ .wrap,main.narrow,.study{width:calc(100% - 24px)}
+ .hero{height:160px}
+ .hero .primary{min-height:36px;min-width:108px}
+ .tile{padding:12px 10px;height:139px}
+ .tile h3{font-size:17px}
+ .completion{left:10px;right:10px}
+ .tool p{font-size:10px}
+ .tabs a{font-size:13px}
+ .row{gap:6px}
+ .row .primary svg{display:none}
+ .result .actions>*{font-size:14px}
+}
+@media(max-width:750px){
+ main.wrap{padding-top:14px}
+ .heading{margin:21px 0 12px}
+ .tile{height:135px}
+ .tile img{width:39%;max-width:80px;bottom:21%}
+ .tool{padding:11px 3px;gap:6px}
+ .tool img{width:37px}
+ .copy p{max-width:42vw}
+}
+@media(max-width:540px){
+ .copy p{max-width:39vw}
+ .heroArt{width:65%;right:-9%;bottom:6%}
+}
+</style>
+</head>
+<body>
+<div id="app"></div>
+<dialog id="modal"></dialog>
+<div id="toast" role="status"></div>
+<script>const basic = [
+  {
+    title: '聊聊日常习惯',
+    en: 'Everyday Habits',
+    cards: [
+      {
+        en: 'My sister usually takes the bus to work.',
+        zh: '我姐姐通常乘公交车上班。',
+        tip: '谈习惯用一般现在时。主语 my sister 相当于 she，动词 take 要加 s。usually 通常放在实义动词前。'
+      },
+      {
+        en: "She doesn't drive on weekdays.",
+        zh: '她工作日不开车。',
+        tip: '主语是 he、she 或 it 时，否定式用 doesn’t 加动词原形。这里用 drive，去掉了词尾的 s。'
+      },
+      {
+        en: 'How often do you ride your bike?',
+        zh: '你多久骑一次自行车？',
+        tip: '用 How often 问频率。主语是 you 时用 do，换成 she 就说 How often does she ride her bike?'
+      }
+    ],
+    quiz: [
+      {
+        q: 'Leo usually ___ lunch at home.',
+        options: ['eat', 'eats', 'eating', 'to eat'],
+        answer: 1,
+        why: 'Leo 是一个人，相当于 he。说平时的习惯，要用第三人称单数 eats。'
+      },
+      {
+        q: "My brother doesn't ___ coffee after dinner.",
+        options: ['drinks', 'drinking', 'to drink', 'drink'],
+        answer: 3,
+        why: 'doesn’t 已经体现了人称，后面的动词用原形 drink。'
+      },
+      {
+        q: '“___ do you go swimming?” “Twice a week.”',
+        options: ['How often', 'How old', 'How far', 'How long'],
+        answer: 0,
+        why: 'Twice a week 表示“每周两次”，回答的是频率，所以问 How often。'
+      }
+    ],
+    exam: [
+      {
+        q: 'How often ___ your dad cook dinner?',
+        options: ['is', 'do', 'does', 'are'],
+        answer: 2,
+        why: 'your dad 相当于 he，询问他平常做饭的频率，用 does 加原形 cook。'
+      },
+      {
+        q: 'Mia walks to school, but she ___ home.',
+        options: ['usually take the bus', 'usually takes the bus', 'usually taking the bus', 'is usually take the bus'],
+        answer: 1,
+        why: '主语 she 后用 takes。表示频率的 usually 放在 takes 前，take the bus home 表示“乘公交车回家”。'
+      }
+    ]
+  },
+  {
+    title: '描述眼前的动作',
+    en: 'Right Now',
+    cards: [
+      {
+        en: "I'm waiting for the train.",
+        zh: '我正在等火车。',
+        tip: '说此刻正在做的事，用 am、is 或 are 加动词的 -ing 形式。I’m 是 I am 的缩写。'
+      },
+      {
+        en: "The kids aren't sleeping. They're reading.",
+        zh: '孩子们没在睡觉，他们在看书。',
+        tip: '复数主语用 are。否定时在 are 后面加 not，are not 可以缩写成 aren’t。'
+      },
+      {
+        en: 'What is Emma making?',
+        zh: '埃玛在做什么东西？',
+        tip: '问正在做什么，把 is 放到主语 Emma 前。make 变成 making 时，先去掉词尾不发音的 e。'
+      }
+    ],
+    quiz: [
+      {
+        q: 'Look! The dog ___ after a ball.',
+        options: ['chasing', 'are chasing', 'is chasing', 'chase'],
+        answer: 2,
+        why: 'Look! 提醒对方看眼前的动作。the dog 是单数，搭配 is chasing。'
+      },
+      {
+        q: '“我们现在没在看电视。” 哪句意思相符？',
+        options: ["We aren't watching TV right now.", "We don't have a TV.", "We can't watch TV tonight.", 'We watch TV every night.'],
+        answer: 0,
+        why: '此刻没有做某事，用 aren’t 加动词的 -ing 形式。right now 指现在。'
+      },
+      {
+        q: 'What ___ your friends doing in the garden?',
+        options: ['do', 'is', 'does', 'are'],
+        answer: 3,
+        why: 'your friends 是复数。问他们正在做什么，用 What are your friends doing?'
+      }
+    ],
+    exam: [
+      {
+        q: "Please call back later. I'm ___ dinner right now.",
+        options: ['make', 'making', 'makes', 'made'],
+        answer: 1,
+        why: 'I’m 后接 making，表示现在正在做晚饭。make 要先去掉结尾的 e 再加 ing。'
+      },
+      {
+        q: '想问“你在等谁？”，应该怎么说？',
+        options: ['Who do you work for?', 'Who is waiting for you?', 'Who are you waiting for?', 'What are you looking for?'],
+        answer: 2,
+        why: 'wait for someone 表示“等某人”。询问这个人是谁，把 who 放在句首，保留句末的 for。'
+      }
+    ]
+  },
+  {
+    title: '讲述过去的经历',
+    en: 'Talking About the Past',
+    cards: [
+      {
+        en: 'We visited a farm last weekend.',
+        zh: '上周末我们参观了一个农场。',
+        tip: 'last weekend 表示已经过去的时间。讲当时发生的事，规则动词 visit 在结尾加 ed。'
+      },
+      {
+        en: 'I went there with my cousins.',
+        zh: '我是和表亲们一起去的。',
+        tip: '有些动词的过去式需要单独记。go 变成 went，see 变成 saw，take 变成 took。'
+      },
+      {
+        en: "Did you take any photos? No, I didn't take any.",
+        zh: '你拍照了吗？没有，我一张都没拍。',
+        tip: '问过去做过的事，用 Did 加主语和动词原形。否定用 didn’t 加原形，所以两处都是 take。'
+      }
+    ],
+    quiz: [
+      {
+        q: 'Yesterday we ___ a small museum near the river.',
+        options: ['visit', 'visits', 'visiting', 'visited'],
+        answer: 3,
+        why: 'Yesterday 指昨天，这次参观已经结束，visit 变成过去式 visited。'
+      },
+      {
+        q: 'My friends and I ___ camping last month.',
+        options: ['goed', 'went', 'go', 'going'],
+        answer: 1,
+        why: 'go camping 表示“去露营”。go 是不规则动词，过去式为 went。'
+      },
+      {
+        q: 'Did you ___ the new film last night?',
+        options: ['saw', 'seeing', 'see', 'seen'],
+        answer: 2,
+        why: 'Did 已经表示过去，后面的动词用原形 see。'
+      }
+    ],
+    exam: [
+      {
+        q: "We didn't ___ a taxi to the station yesterday.",
+        options: ['take', 'took', 'taken', 'taking'],
+        answer: 0,
+        why: '即便有 yesterday，didn’t 后也要用动词原形 take。take a taxi 表示“打车”。'
+      },
+      {
+        q: 'We ___ two foxes on our walk yesterday morning.',
+        options: ['seen', 'see', 'seeing', 'saw'],
+        answer: 3,
+        why: 'yesterday morning 指明是过去的一次经历，see 的过去式是 saw。'
+      }
+    ]
+  },
+  {
+    title: '说说近期打算',
+    en: 'Making Plans',
+    cards: [
+      {
+        en: "I'm going to join a running club.",
+        zh: '我打算加入一个跑步俱乐部。',
+        tip: '提前想好的计划可以用 be going to 表达。to 后接动词原形，如 join。'
+      },
+      {
+        en: "We're not going to stay overnight.",
+        zh: '我们不打算在那里过夜。',
+        tip: '改变计划时可以把 not 放在 be 动词后。We’re not 和 We aren’t 都是 We are not 的缩写。'
+      },
+      {
+        en: 'When are you going to leave?',
+        zh: '你打算什么时候出发？',
+        tip: '想知道计划的时间，用 When 开头，再把 are 放在 you 前。问地点时把 When 换成 Where。'
+      }
+    ],
+    quiz: [
+      {
+        q: 'Sam is going to ___ a new job next week.',
+        options: ['starts', 'started', 'start', 'starting'],
+        answer: 2,
+        why: 'is going to 后接动词原形 start，整句表示萨姆下周要开始一份新工作。'
+      },
+      {
+        q: '哪句话表示“我们不打算搬家”？',
+        options: ["We haven't moved yet.", "We aren't going to move.", "We didn't move.", 'We need to move.'],
+        answer: 1,
+        why: 'aren’t going to move 表达未来没有搬家的打算。didn’t move 则是在说过去没搬家。'
+      },
+      {
+        q: '“___ are you going to leave?” “Next Friday.”',
+        options: ['Where', 'Why', 'Who', 'When'],
+        answer: 3,
+        why: 'Next Friday 是出发时间，所以用 When 提问。'
+      }
+    ],
+    exam: [
+      {
+        q: 'Where ___ your sister going to stay this weekend?',
+        options: ['is', 'are', 'does', 'do'],
+        answer: 0,
+        why: '主语 your sister 是单数。把 She is going to stay ... 变成问句时，is 放在主语前。'
+      },
+      {
+        q: '“他们打算在家做饭。” 选出对应的句子。',
+        options: ['They cooked at home.', 'They cook at home every day.', 'They are going to cook at home.', 'They are eating at home now.'],
+        answer: 2,
+        why: 'are going to cook 表示已经有了做饭的打算。every day 表示习惯，now 表示此刻。'
+      }
+    ]
+  },
+  {
+    title: '询问和表达数量',
+    en: 'How Much or How Many?',
+    cards: [
+      {
+        en: 'How many eggs do we need?',
+        zh: '我们需要几个鸡蛋？',
+        tip: '能一个个数的东西，用 How many 加可数名词复数。egg 在这里要加 s。'
+      },
+      {
+        en: 'How much milk is left?',
+        zh: '还剩多少牛奶？',
+        tip: '牛奶、水和米饭通常作为整体计量，用 How much 提问。按瓶数时，可以问 How many bottles of milk?'
+      },
+      {
+        en: 'We have a few apples and a little rice.',
+        zh: '我们还有几个苹果和一点米。',
+        tip: 'a few 指“几个”，后接可数名词复数。a little 指“一点”，后接不可数名词。'
+      }
+    ],
+    quiz: [
+      {
+        q: '___ chairs do we need for the meeting?',
+        options: ['How many', 'How much', 'How long', 'How often'],
+        answer: 0,
+        why: 'chairs 是可数名词复数。要知道需要几把椅子，用 How many。'
+      },
+      {
+        q: '___ water is left in the glass?',
+        options: ['How many', 'How far', 'How much', 'How old'],
+        answer: 2,
+        why: '这里问的是水的量，water 不可数，所以用 How much。'
+      },
+      {
+        q: '想说“请加一点糖”，应如何补全？Please add ___ sugar.',
+        options: ['a few', 'many', 'several', 'a little'],
+        answer: 3,
+        why: 'sugar 在这里指散装的糖，用 a little 表示少量。'
+      }
+    ],
+    exam: [
+      {
+        q: '___ bottles of water should we buy?',
+        options: ['How much', 'How many', 'How often', 'How far'],
+        answer: 1,
+        why: '这次要数的是 bottles，瓶子可以逐个计数，所以问 How many bottles of water。'
+      },
+      {
+        q: '想说“还有几个座位”，应如何补全？There are ___ seats left.',
+        options: ['a little', 'much', 'a few', 'a bit of'],
+        answer: 2,
+        why: 'seats 是可数名词复数，用 a few 表示还有几个。'
+      }
+    ]
+  },
+  {
+    title: '比较不同选择',
+    en: 'Comparing Options',
+    cards: [
+      {
+        en: 'This route is shorter than the other one.',
+        zh: '这条路线比另一条短。',
+        tip: '比较两个事物，常用比较级加 than。short 这样的短形容词通常加 er，变成 shorter。'
+      },
+      {
+        en: 'The train is more expensive than the bus.',
+        zh: '坐火车比坐公交车贵。',
+        tip: 'expensive 这类较长的形容词常在前面加 more 构成比较级，形容词本身保持原样。'
+      },
+      {
+        en: 'This room is as quiet as the one upstairs.',
+        zh: '这个房间跟楼上的房间一样安静。',
+        tip: '表示两者程度相同，用 as 加形容词原形再加 as。加上 not 就表示“不如……那么……”。'
+      }
+    ],
+    quiz: [
+      {
+        q: 'This bag is ___ than mine.',
+        options: ['light', 'lightest', 'more lightest', 'lighter'],
+        answer: 3,
+        why: 'than 提示需要比较级。light 是短形容词，比较级为 lighter。'
+      },
+      {
+        q: 'This chair is ___ than that one.',
+        options: ['more comfortable', 'comfortabler', 'most comfortable', 'as comfortable'],
+        answer: 0,
+        why: 'comfortable 的比较级是 more comfortable，用来比较两把椅子的舒适程度。'
+      },
+      {
+        q: '“两台电脑一样快。” 选出正确表达。',
+        options: ['My computer is slower than yours.', 'My computer is as fast as yours.', 'My computer is faster than yours.', "My computer isn't as fast as yours."],
+        answer: 1,
+        why: 'as fast as 表示速度一样快。not as fast as 表示速度比对方慢。'
+      }
+    ],
+    exam: [
+      {
+        q: 'This ticket costs £20. That one costs £30. This ticket is ___ than that one.',
+        options: ['more expensive', 'as cheap', 'cheapest', 'cheaper'],
+        answer: 3,
+        why: '20 英镑低于 30 英镑，第一张票更便宜。cheap 的比较级是 cheaper。'
+      },
+      {
+        q: '“The sofa isn’t as soft as the bed.” 哪个更软？',
+        options: ['床', '沙发', '一样软', '两者都没提到'],
+        answer: 0,
+        why: 'A isn’t as soft as B 表示 A 没有 B 软，所以床更软。'
+      }
+    ]
+  },
+  {
+    title: '礼貌地提出请求',
+    en: 'Polite Requests',
+    cards: [
+      {
+        en: 'Could you speak a little more slowly, please?',
+        zh: '您能说得稍微慢一点吗？',
+        tip: '请别人做某事，可以说 Could you 加动词原形。句尾加 please 让语气更礼貌。'
+      },
+      {
+        en: 'Can I borrow your charger?',
+        zh: '我能借用一下你的充电器吗？',
+        tip: '想征得许可，用 Can I 加动词原形。borrow 是“借入”，可以说 borrow something from someone。'
+      },
+      {
+        en: 'Could you lend me your pen?',
+        zh: '你能把笔借给我吗？',
+        tip: 'lend 是“借出”。lend me your pen 里的 me 是收到笔的人，your pen 是借出的东西。'
+      }
+    ],
+    quiz: [
+      {
+        q: 'Could you ___ the window, please?',
+        options: ['opening', 'open', 'to open', 'opens'],
+        answer: 1,
+        why: 'Could you 后面接动词原形 open，这是请对方开窗的礼貌说法。'
+      },
+      {
+        q: '你想借用同学的词典。Can I ___ your dictionary?',
+        options: ['lend', 'send', 'give', 'borrow'],
+        answer: 3,
+        why: '你是借入词典的人，主语是 I，所以选 borrow。'
+      },
+      {
+        q: '同事想借你的雨伞。你说 “Sure, I can ___ you mine.”',
+        options: ['lend', 'borrow', 'borrow from', 'keep'],
+        answer: 0,
+        why: '你要借出自己的雨伞，用 lend you mine。mine 在这里指 my umbrella。'
+      }
+    ],
+    exam: [
+      {
+        q: '你没听清，想请对方再说一遍。哪一句最贴切？',
+        options: ['Can I say that again?', 'Could you write your name here?', 'Could you say that again, please?', 'Can I ask you a question?'],
+        answer: 2,
+        why: '希望对方重复，用 Could you say that again? 换成 Can I 就是请求自己再说一次。'
+      },
+      {
+        q: '“我可以向你借一把尺子吗？” Can I ___ a ruler from you?',
+        options: ['lend', 'borrow', 'bring', 'leave'],
+        answer: 1,
+        why: 'borrow a ruler from you 表示“向你借一把尺子”，借到尺子的人是 I。'
+      }
+    ]
+  },
+  {
+    title: '给出建议和理由',
+    en: 'Advice and Reasons',
+    cards: [
+      {
+        en: 'You should take a break.',
+        zh: '你应该休息一下。',
+        tip: '给出建议时，用 should 加动词原形。即使主语换成 he，也说 He should take a break.'
+      },
+      {
+        en: "You shouldn't skip breakfast.",
+        zh: '你最好别省掉早饭。',
+        tip: '建议对方别做某事，用 shouldn’t 加动词原形。skip a meal 指“省掉一顿饭”。'
+      },
+      {
+        en: "I'm tired because I slept badly, so I'm going to bed early.",
+        zh: '我没睡好，觉得很累，所以打算早点睡。',
+        tip: 'because 后面给原因，so 后面说结果。没睡好是累的原因，决定早睡是累带来的结果。'
+      }
+    ],
+    quiz: [
+      {
+        q: 'The train leaves soon. We should ___ now.',
+        options: ['to leave', 'leaving', 'leave', 'leaves'],
+        answer: 2,
+        why: 'should 后接动词原形，should leave 表示“应该出发”。'
+      },
+      {
+        q: '你想劝朋友别熬夜，哪句话合适？',
+        options: ["You shouldn't stay up late.", 'You should stay up late.', 'You stayed up late.', 'Do you stay up late?'],
+        answer: 0,
+        why: 'stay up late 是“熬夜”，加上 shouldn’t 就是建议对方不要熬夜。'
+      },
+      {
+        q: '“我带了把伞，因为外面在下雨。” I took an umbrella ___ it was raining.',
+        options: ['so', 'but', 'or', 'because'],
+        answer: 3,
+        why: '下雨是带伞的原因，把原因放在 because 后面。'
+      }
+    ],
+    exam: [
+      {
+        q: '“公交车晚点了，所以我走路去了学校。” The bus was late, ___ I walked to school.',
+        options: ['because', 'so', 'or', 'if'],
+        answer: 1,
+        why: '步行上学是公交车晚点带来的结果，用 so 引出。'
+      },
+      {
+        q: '“他不应该在这里停车。” He ___ here.',
+        options: ["shouldn't to park", "doesn't should park", "shouldn't parks", "shouldn't park"],
+        answer: 3,
+        why: '用 shouldn’t 表示“不应该”，后接动词原形 park，无论主语是谁都一样。'
+      }
+    ]
+  }
+]
+</script>
+<script>const advanced = [
+  {
+    title: '讲清事件先后',
+    en: 'Telling a Story',
+    cards: [
+      { en: 'I was cycling home when it started to rain.', zh: '开始下雨时，我正骑车回家。', tip: '用 was/were + 动词-ing 描述当时正在发生的事，用一般过去时讲中途发生的事。' },
+      { en: 'By the time we arrived, the film had already started.', zh: '我们到的时候，电影已经开始了。', tip: '两件事都发生在过去，用 had + 过去分词标出先发生的那一件。' },
+      { en: 'She put down her bag, took off her coat and sat down.', zh: '她放下包，脱掉外套，坐了下来。', tip: '按发生顺序叙述一串动作时，连续使用一般过去时就能讲清先后。' }
+    ],
+    quiz: [
+      { q: '表达“灯灭时我正在看书”。I ___ a book when the lights went out.', options: ['have read', 'was reading', 'am reading', 'will read'], answer: 1, why: '灯灭是过去的一个时间点，当时正在看书，用 was reading。' },
+      { q: 'When I reached the station, the last bus had left. 哪件事先发生？', options: ['我到达车站', '我上了末班车', '我买了车票', '末班车开走了'], answer: 3, why: 'had left 表示车已经开走，时间早于 reached the station。' },
+      { q: 'Yesterday Leo opened the door, stepped inside and ___ the light on.', options: ['turned', 'turns', 'turning', 'has turned'], answer: 0, why: '三个动作依次发生在昨天，turned 与 opened、stepped 时态一致。' }
+    ],
+    exam: [
+      { q: 'By the time I got to the café yesterday, my friends ___ already ordered.', options: ['have', 'are', 'had', 'will'], answer: 2, why: '点单早于昨天到店的时间，需用过去完成时 had ordered。' },
+      { q: '表达“电话响时他们正在吃晚饭”。They ___ dinner when the phone rang.', options: ['were having', 'are having', 'will have', 'have had'], answer: 0, why: 'rang 指过去发生的事，正在进行的背景动作要用 were having。' }
+    ]
+  },
+  {
+    title: '用从句补充细节',
+    en: 'Adding Details',
+    cards: [
+      { en: 'The woman who lives upstairs is a pilot.', zh: '住在楼上的那位女士是一名飞行员。', tip: 'who 指人，在从句里作主语。这里 who lives upstairs 说明是哪位女士。' },
+      { en: 'I met a writer whose books I love.', zh: '我遇到了一位作家，我很喜欢他的书。', tip: 'whose 表示所属关系，后面直接接名词。whose books 指这位作家写的书。' },
+      { en: 'This is the café where we first met.', zh: '这就是我们初次见面的咖啡馆。', tip: 'where 在从句里表示地点，相当于 in which。we first met 本身已是完整的主谓结构。' }
+    ],
+    quiz: [
+      { q: 'The nurse ___ looked after me was very kind.', options: ['where', 'whose', 'who', 'when'], answer: 2, why: 'the nurse 指人，looked after 前缺主语，选 who。' },
+      { q: 'Do you know the artist ___ painting won first prize?', options: ['whose', 'which', 'where', 'who'], answer: 0, why: 'painting 与 artist 有所属关系，whose painting 表示“这位艺术家的画”。' },
+      { q: 'That’s the park ___ we used to play as kids.', options: ['who', 'whose', 'when', 'where'], answer: 3, why: 'we used to play 结构完整，缺少表示“在公园里”的地点状语，用 where。' }
+    ],
+    exam: [
+      { q: 'We helped a tourist ___ phone had been stolen.', options: ['where', 'whose', 'when', 'who'], answer: 1, why: '从句主语是游客的手机，用 whose phone 表示所属关系。' },
+      { q: 'I visited the village ___ my grandparents grew up.', options: ['where', 'whose', 'who', 'which'], answer: 0, why: 'grow up 是不及物短语，村庄是成长的地点，where 在此相当于 in which。' }
+    ]
+  },
+  {
+    title: '表达条件与假设',
+    en: 'What If?',
+    cards: [
+      { en: 'If it clears up tomorrow, we’ll go hiking.', zh: '如果明天天晴，我们就去徒步。', tip: '说将来可能实现的条件，if 从句用一般现在时，主句可用 will + 动词原形。' },
+      { en: 'If I lived closer, I would walk to work.', zh: '我要是住得近一点，就会走路上班。', tip: '假设现在的情况有所不同，if 从句用过去式，主句用 would + 动词原形。' },
+      { en: 'If we had left earlier, we would have caught the train.', zh: '要是我们早点出发，就赶上火车了。', tip: '回想过去没能实现的假设，用 if + had done 搭配 would have done。' }
+    ],
+    quiz: [
+      { q: 'If the weather ___ nice tomorrow, we’ll eat outside.', options: ['was', 'would be', 'has been', 'is'], answer: 3, why: '这里讨论明天可能出现的天气，if 从句用一般现在时 is。' },
+      { q: 'I don’t have a car. If I ___ one, I would drive you home.', options: ['have', 'had', 'will have', 'am having'], answer: 1, why: '现实是没有车，假设现在有车时用过去式 had，与 would drive 呼应。' },
+      { q: 'If I had set an alarm, I would have woken up on time. 说话人想表达什么？', options: ['当时没设闹钟，没能按时醒来', '明天准备设闹钟', '每天都按时醒来', '当时设了闹钟并按时醒来'], answer: 0, why: 'had set 和 would have woken up 共同表达与过去事实相反的假设。' }
+    ],
+    exam: [
+      { q: 'I missed the concert. If I had bought a ticket in time, I ___ to the show last night.', options: ['will go', 'would go', 'would have gone', 'go'], answer: 2, why: '演出已经结束，假设过去能去看演出，主句需用 would have gone。' },
+      { q: 'I can’t swim. If I could swim, I ___ the team now.', options: ['will have joined', 'would join', 'joined', 'had joined'], answer: 1, why: '现在不会游泳，假设自己会游泳，用 would join 表达现在能做的事。' }
+    ]
+  },
+  {
+    title: '说出推测的把握',
+    en: 'Degrees of Certainty',
+    cards: [
+      { en: 'You’ve been up all night. You must be exhausted.', zh: '你整晚没睡，一定累坏了。', tip: '根据证据对现在的情况作出很有把握的肯定推测，用 must be。' },
+      { en: 'She might be on the train. I’m not sure.', zh: '她可能在火车上，我不太确定。', tip: 'might 表示一种可能性。用 might be 时，说话人仍然保留其他解释。' },
+      { en: 'That can’t have been Jo. She was abroad that week.', zh: '那个人不可能是乔。那周她在国外。', tip: 'can’t have + 过去分词表示坚信某件事过去不可能发生。' }
+    ],
+    quiz: [
+      { q: '哪一句最贴近“她可能在图书馆，但我不确定”？', options: ['She must be at the library.', 'She can’t be at the library.', 'She might be at the library.', 'She used to be at the library.'], answer: 2, why: 'might 表达可能性。must 表示把握很大，can’t 表示不可能。' },
+      { q: 'You just ran a marathon. You must be tired. 这里的 must 表达什么？', options: ['强制要求', '很有把握的推测', '请求允许', '将来的计划'], answer: 1, why: '刚跑完马拉松是判断依据，must be tired 表示“一定很累”。' },
+      { q: '哪一句表示“他昨晚不可能看到我”？', options: ['He must have seen me last night.', 'He saw me last night.', 'He might have seen me last night.', 'He can’t have seen me last night.'], answer: 3, why: '用 can’t have seen 否定过去发生某事的可能性。seen 是 see 的过去分词。' }
+    ],
+    exam: [
+      { q: 'The café can’t have been open at six. 说话人认为六点时咖啡馆是什么状态？', options: ['肯定还在营业', '肯定没营业', '可能在营业', '必须开门营业'], answer: 1, why: 'can’t have been open 表示说话人确信当时不可能在营业。' },
+      { q: '想保留不确定性，哪一句适合表达“钥匙也许在我外套里”？', options: ['The keys must be in my coat.', 'The keys can’t be in my coat.', 'The keys are definitely in my coat.', 'The keys might be in my coat.'], answer: 3, why: 'might be 表示一种猜测。must 和 definitely 的语气都更肯定。' }
+    ]
+  },
+  {
+    title: '委婉地提问',
+    en: 'Asking Indirectly',
+    cards: [
+      { en: 'Could you tell me where the station is?', zh: '能告诉我车站在哪里吗？', tip: '在 Could you tell me 后面，疑问词后的部分用陈述语序，先说主语 the station，再说 is。' },
+      { en: 'Do you know what time the shop closes?', zh: '你知道商店几点关门吗？', tip: '把 What time does the shop close? 放进另一问句时，去掉助动词 does，并把 close 改为 closes。' },
+      { en: 'I was wondering whether you had a moment.', zh: '想问一下你现在有没有空。', tip: '把一般疑问句转为间接提问时，用 whether 或 if 引出“是否”。I was wondering 能让请求更委婉。' }
+    ],
+    quiz: [
+      { q: 'Could you tell me ___?', options: ['where the exit is', 'where is the exit', 'the exit where is', 'is where the exit'], answer: 0, why: '间接问句中 where 后用“主语 + 谓语”的顺序，即 the exit is。' },
+      { q: 'Do you know what time ___ every day?', options: ['does the library open', 'the library open', 'the library opens', 'opens the library'], answer: 2, why: '从句用陈述语序，the library 是第三人称单数，一般现在时用 opens。' },
+      { q: '想问“是否有空位”。I was wondering ___ there were any seats left.', options: ['what', 'whether', 'who', 'which'], answer: 1, why: '有无空位可以用是或否来回答，whether 引出这个问题。' }
+    ],
+    exam: [
+      { q: 'Could you tell me why ___ yesterday?', options: ['did the train stop', 'the train stop', 'stopped the train', 'the train stopped'], answer: 3, why: '间接问句里先放主语 the train，再用过去式 stopped 表示昨天的动作。' },
+      { q: '表达“你知道这里是否能刷卡吗？” Do you know ___ they take cards here?', options: ['if', 'whose', 'which', 'what'], answer: 0, why: '这里要问能否刷卡，if 在间接问句里表示“是否”。' }
+    ]
+  },
+  {
+    title: '读懂转折与因果',
+    en: 'Linking Ideas',
+    cards: [
+      { en: 'Despite the heavy rain, the match went ahead.', zh: '尽管下着大雨，比赛还是照常进行了。', tip: 'despite 表示让步，后面可接名词短语或动词-ing 形式。若后面直接接完整句子，可用 although。' },
+      { en: 'The room was tiny. However, it had a great view.', zh: '房间很小，不过景色很美。', tip: 'however 放在第二句开头并加逗号，提示接下来的信息与前一句形成转折。' },
+      { en: 'The road was flooded. As a result, we had to turn back.', zh: '路被水淹了，因此我们只好折返。', tip: 'as a result 把前一句的原因和接下来的结果连起来。先找原因，再看它造成了什么影响。' }
+    ],
+    quiz: [
+      { q: '___ feeling nervous, Mia gave a great speech.', options: ['Although', 'Because', 'While she', 'Despite'], answer: 3, why: 'feeling nervous 是动词-ing 短语，且前后有让步关系，选 Despite。' },
+      { q: 'The tickets were expensive. However, the show sold out. 第二句与第一句是什么关系？', options: ['转折', '举例', '时间顺序', '同义复述'], answer: 0, why: '票贵通常会影响销售，演出却售罄了。However 引出与预期不同的结果。' },
+      { q: '选择明确表示因果的连接语。The lift was broken. ___, we had to take the stairs.', options: ['For example', 'In contrast', 'As a result', 'Similarly'], answer: 2, why: '电梯坏是原因，必须走楼梯是结果，用 As a result 连接。' }
+    ],
+    exam: [
+      { q: '___ the journey took six hours, it was worth it.', options: ['Although', 'Despite', 'Because of', 'In spite of'], answer: 0, why: 'the journey took six hours 是完整从句，Although 可直接引导让步状语从句。' },
+      { q: 'The online form was confusing. As a result, many users called for help. 哪一项是结果？', options: ['用户填写了纸质表格', '表格设计复杂', '许多用户打电话求助', '网站停止服务'], answer: 2, why: 'As a result 之后的内容是结果。表格难懂导致许多人打电话求助。' }
+    ]
+  },
+  {
+    title: '抓住阅读线索',
+    en: 'Reading for Clues',
+    cards: [
+      { en: 'The pool is open daily except on Mondays.', zh: '泳池除周一外每天都开放。', tip: '先找范围词 daily，再找例外标志 except，把周一从开放日中排除。' },
+      { en: 'Only members can book courts in advance.', zh: '只有会员可以提前预订球场。', tip: 'only 限定的是提前预订的资格。这句话没有交代非会员能否现场使用球场。' },
+      { en: 'Bring your own towel, as none are provided.', zh: '请自带毛巾，这里不提供毛巾。', tip: 'none 指前文提到的同类物品，as 在这里表示原因。读到代词时，回看它指向的内容。' }
+    ],
+    quiz: [
+      { q: 'Tours run every day except Tuesday. 哪一天没有导览？', options: ['周一', '周二', '周三', '周五'], answer: 1, why: 'except Tuesday 把周二从 every day 中排除了。' },
+      { q: 'Only students get a discount on weekday tickets. 可以确定的是哪一项？', options: ['只有学生能买票', '周末免费入场', '所有门票都打折', '非学生买工作日的票没有折扣'], answer: 3, why: 'Only students 限定了工作日购票折扣的适用人群。原文没有限制入场资格。' },
+      { q: 'We wanted to rent bikes, but none were available. none 指什么？', options: ['出租店', '顾客', '可租的自行车', '停车位'], answer: 2, why: '前文要租的是 bikes，none were available 说明没有可供租用的自行车。' }
+    ],
+    exam: [
+      { q: 'The museum is free every Sunday except the first Sunday of each month. 哪一天确定免费？', options: ['每月第一个周日', '每月第二个周日', '每月第一个周六', '每月最后一个周五'], answer: 1, why: '免费范围是各个周日，再排除每月首个周日，第二个周日仍在范围内。' },
+      { q: 'Only guests with a reservation may enter before noon. 哪一项符合规定？', options: ['所有人都可在上午入场', '没有预约的人全天都不能入场', '有预约也必须等到中午', '上午入场的客人必须有预约'], answer: 3, why: 'Only 限定了中午前可入场的人群。原文没有说明中午以后的入场条件。' }
+    ]
+  },
+  {
+    title: '换种说法表达',
+    en: 'Paraphrasing',
+    cards: [
+      { en: 'The box was too heavy for me to lift.', zh: '箱子太重了，我搬不起来。', tip: 'too + 形容词 + for sb. + to do 表示程度过高而做不到。也可说 It was so heavy that I couldn’t lift it.' },
+      { en: 'We won’t leave unless everyone is ready.', zh: '除非大家都准备好了，否则我们不会出发。', tip: 'unless 表示“除非”，相当于 if ... not。这里也可说 If not everyone is ready, we won’t leave.' },
+      { en: 'I’d rather walk than wait for a taxi.', zh: '比起等出租车，我更愿意走路。', tip: 'would rather 后接动词原形，than 引出另一选择。改用 prefer 时可以说 I prefer walking to waiting for a taxi.' }
+    ],
+    quiz: [
+      { q: 'The water was too cold for us to swim in. 哪一句意思相同？', options: ['We enjoyed swimming in cold water.', 'The water was warm enough to swim in.', 'The water was so cold that we couldn’t swim in it.', 'We swam until we felt cold.'], answer: 2, why: 'too cold 表示冷到无法游泳，改写时用 so cold that 加上否定结果。' },
+      { q: 'You can’t enter unless you show your ticket. 哪句意思相同？', options: ['You can’t enter if you don’t show your ticket.', 'You can enter without a ticket.', 'You must leave if you show your ticket.', 'You can only enter if you hide your ticket.'], answer: 0, why: 'unless you show your ticket 等于 if you don’t show your ticket，主句的否定保留。' },
+      { q: 'I’d rather cook at home than eat out. 说话人更喜欢什么？', options: ['外出用餐', '在家做饭', '订外卖', '去朋友家吃饭'], answer: 1, why: 'would rather 后面紧接的是更愿意做的事，这里是 cook at home。' }
+    ],
+    exam: [
+      { q: 'I prefer cycling to driving. 哪一句意思相同？', options: ['I’d rather drive than cycle.', 'I dislike both cycling and driving.', 'I enjoy driving as much as cycling.', 'I’d rather cycle than drive.'], answer: 3, why: 'prefer A to B 和 would rather A than B 都更偏好前者。would rather 后用动词原形 cycle。' },
+      { q: 'The shelf was so high that Ben couldn’t reach it. 选择同义句。', options: ['The shelf was low enough for Ben to reach.', 'Ben reached the shelf easily.', 'The shelf was too high for Ben to reach.', 'Ben was too tall to stand up.'], answer: 2, why: 'so high that Ben couldn’t reach it 表示高到够不着，可换成 too high for Ben to reach。' }
+    ]
+  }
+];
+</script>
+<script>const daily = [
+  {
+    title: "咖啡店点单",
+    en: "Ordering Coffee",
+    cards: [
+      {
+        en: "Could I get an iced latte with oat milk?",
+        zh: "请给我一杯燕麦奶冰拿铁，好吗？",
+        tip: "在柜台点单可以用 Could I get…?，再用 with 补充配料要求。"
+      },
+      {
+        en: "Could you use half the usual amount of syrup?",
+        zh: "糖浆能只放平常的一半吗？",
+        tip: "half the usual amount of 表示常规用量的一半，比 less（少一些）更具体。"
+      },
+      {
+        en: "I'll have mine to go, please.",
+        zh: "我这杯要带走，谢谢。",
+        tip: "在美式英语里，to go 表示外带，for here 表示在店里喝。mine 指我点的那杯。"
+      }
+    ],
+    quiz: [
+      {
+        q: "你想要一杯燕麦奶冰拿铁，该怎么点？",
+        options: ["Could I get a hot latte with oat milk?", "Could I get an iced latte with oat milk?", "Could I get an iced latte with whole milk?", "Could I get an iced coffee without milk?"],
+        answer: 1,
+        why: "iced 指加冰的，oat milk 是燕麦奶。whole milk 则是全脂牛奶。"
+      },
+      {
+        q: "店员通常加四泵糖浆。你说 “Half the usual amount of syrup, please.”，你要几泵？",
+        options: ["四泵", "一泵", "三泵", "两泵"],
+        answer: 3,
+        why: "half the usual amount 指平常用量的一半，四泵的一半是两泵。"
+      },
+      {
+        q: "店员问 “For here or to go?”，你赶着去上班，想带走。怎么回答？",
+        options: ["To go, please.", "For here, please.", "Just the one, thanks.", "No ice, please."],
+        answer: 0,
+        why: "To go, please. 直接表示外带。Just the one. 回答的是数量。"
+      }
+    ],
+    exam: [
+      {
+        q: "“I'll have mine to go, but she's staying.” 两位客人会怎么喝咖啡？",
+        options: ["两人都外带", "说话的人堂食，同伴外带", "说话的人外带，同伴堂食", "两人都堂食"],
+        answer: 2,
+        why: "mine 指说话的人那杯，to go 表示带走，she's staying 表示同伴会留下来。"
+      },
+      {
+        q: "你想让店员把香草糖浆的用量减半，其他配料不变。哪句最准确？",
+        options: ["Could you leave out the vanilla syrup?", "Could you use half the usual amount of vanilla syrup?", "Could you use a little less vanilla syrup?", "Could you make it half the usual size?"],
+        answer: 1,
+        why: "half the usual amount 明确要求用量减半。a little less 只表示少一点，leave out 则是完全不加。"
+      }
+    ]
+  },
+  {
+    title: "搭车与换乘",
+    en: "Getting Around",
+    cards: [
+      {
+        en: "Does this bus go all the way to the airport?",
+        zh: "坐这辆公交车能一直到机场吗？",
+        tip: "go all the way to 用来确认能否直接到达目的地，途中仍可能停靠其他站点。"
+      },
+      {
+        en: "You'll need to change trains at Central.",
+        zh: "你得在中央站换乘。",
+        tip: "change trains 表示换乘火车或地铁，用 at 引出换乘的车站。"
+      },
+      {
+        en: "Could you let me know when we get to Park Street?",
+        zh: "到公园街时，能提醒我一下吗？",
+        tip: "let me know 是口语里常用的“告诉我一下”。用 when 表示将来的时间时，从句里用一般现在时。"
+      }
+    ],
+    quiz: [
+      {
+        q: "你想知道坐这班车能否一路到码头，无需换车。该问哪句？",
+        options: ["Does this bus stop at every stop?", "How long is the ride to the pier?", "Does this bus go all the way to the pier?", "How often does this bus run?"],
+        answer: 2,
+        why: "go all the way to the pier 询问能否一直坐到码头。How long 问时长，How often 问班次频率。"
+      },
+      {
+        q: "“Stay on this train until Oak Street, then change trains.” 你应该怎么走？",
+        options: ["坐到橡树街再换车", "在橡树街前一站下车", "一直留在原车上，无需换车", "从橡树街开始步行"],
+        answer: 0,
+        why: "until Oak Street 表示坐到橡树街，then change trains 说明到站后还要换乘。"
+      },
+      {
+        q: "Could you let me know when we ___ to the museum?",
+        options: ["getting", "to get", "got", "get"],
+        answer: 3,
+        why: "这里的 when 从句说明何时提醒。主语是 we，表示将来的到达时间用一般现在时 get。"
+      }
+    ],
+    exam: [
+      {
+        q: "“Take the blue line to West End and change there for the green line to City Hall.” 去市政厅要在哪里换乘？",
+        options: ["市政厅站", "西区站", "绿线终点站", "无需换乘"],
+        answer: 1,
+        why: "there 指前文的 West End。先坐蓝线到西区站，再换绿线去市政厅。"
+      },
+      {
+        q: "你已经上车，想请司机在车到图书馆时提醒你。选出最合适的请求。",
+        options: ["Could you tell me how often this bus runs?", "Could you tell me when the library opens?", "Could you let me know when we reach the library?", "Could you tell me how far it is to the library?"],
+        answer: 2,
+        why: "let me know when we reach… 表示抵达时提醒我。when the library opens 问的是图书馆的开放时间。"
+      }
+    ]
+  },
+  {
+    title: "酒店入住与退房",
+    en: "At the Hotel",
+    cards: [
+      {
+        en: "I have a reservation under the name Chen.",
+        zh: "我有预订，预订人姓陈。",
+        tip: "under the name… 说明登记时用的名字。前台常问 What name is the reservation under?"
+      },
+      {
+        en: "Could I leave my bags here until my room is ready?",
+        zh: "房间准备好之前，我能把行李寄存在这里吗？",
+        tip: "leave something here 表示把东西暂时放在这里。until 说明寄存到什么时候。"
+      },
+      {
+        en: "Would it be possible to get a late checkout?",
+        zh: "请问可以延迟退房吗？",
+        tip: "Would it be possible to…? 适合礼貌询问能否通融。late checkout 指晚些退房，和多住一晚有区别。"
+      }
+    ],
+    quiz: [
+      {
+        q: "前台问 “What name is the reservation under?”，你该提供什么信息？",
+        options: ["预订时用的姓名", "预订确认码", "房间类型", "离店日期"],
+        answer: 0,
+        why: "under 在这里表示登记在某个名字下。前台要用预订人的姓名查找记录。"
+      },
+      {
+        q: "房间两点才准备好，你想先寄存行李到两点。怎么说？",
+        options: ["Could you send my bags up at two?", "Could I check out at two?", "Could I leave my bags here until two?", "Could someone pick up my bags at two?"],
+        answer: 2,
+        why: "leave my bags here 表示寄存在这里，until two 是到两点为止。send my bags up 指把行李送上楼。"
+      },
+      {
+        q: "酒店规定上午十一点退房，你想下午一点再退。应该询问哪项服务？",
+        options: ["An early check-in", "A late checkout", "An extra night", "A room upgrade"],
+        answer: 1,
+        why: "late checkout 是在退房当天延后离店。early check-in 是提前入住，an extra night 是多住一晚。"
+      }
+    ],
+    exam: [
+      {
+        q: "“We can't offer a late checkout, but we can hold your bags until six.” 酒店同意了什么？",
+        options: ["把退房时间延到六点", "六点后办理入住", "六点把行李送到房间", "退房后帮你寄存行李到六点"],
+        answer: 3,
+        why: "前半句拒绝延迟退房，but 后的 hold your bags until six 表示可以代为保管行李到六点。"
+      },
+      {
+        q: "你姓林，朋友王女士用自己的姓替你订了房。哪句话最能帮助前台查到这笔预订？",
+        options: ["The reservation is under Wang.", "I'd like to make a reservation for Wang.", "The reservation is under Lin.", "I'd like to cancel Wang's reservation."],
+        answer: 0,
+        why: "查询时用登记的姓氏 Wang。make a reservation 是新建预订，cancel 则是取消。"
+      }
+    ]
+  },
+  {
+    title: "和朋友改约",
+    en: "Changing Plans",
+    cards: [
+      {
+        en: "Does Saturday afternoon work for you?",
+        zh: "你周六下午方便吗？",
+        tip: "时间加 work for someone 表示某个时间对某人合适。回答可以说 That works for me."
+      },
+      {
+        en: "Could we push dinner back by half an hour?",
+        zh: "我们能把晚饭推迟半小时吗？",
+        tip: "push… back 表示推迟。by 后接推迟的时长，to 后接新的具体时间。"
+      },
+      {
+        en: "Something's come up. Can I take a rain check?",
+        zh: "我临时有点事，咱们改天再约行吗？",
+        tip: "take a rain check 用来婉拒这次邀请，同时表达下次想参加的意愿，和天气无关。"
+      }
+    ],
+    quiz: [
+      {
+        q: "朋友说 “Would Friday night work for you?”，他想确认什么？",
+        options: ["你周五晚上在哪儿上班", "你周五是否要加班", "你的工作内容", "你周五晚上是否方便"],
+        answer: 3,
+        why: "这里的主语是 Friday night。work for you 询问这个时间是否适合你。"
+      },
+      {
+        q: "原定七点见面。朋友提议 “Let's push it back by twenty minutes.” 新时间是几点？",
+        options: ["六点四十", "七点二十", "七点四十", "八点二十"],
+        answer: 1,
+        why: "push it back 表示推迟，by twenty minutes 表示往后移二十分钟。"
+      },
+      {
+        q: "朋友请你今晚看电影，你这次去不了，但希望改天再约。怎么答？",
+        options: ["I'd love to. See you tonight!", "I'm already on my way.", "Can I take a rain check?", "Could you check the weather?"],
+        answer: 2,
+        why: "take a rain check 是这次无法参加、希望以后再约时常用的委婉表达。"
+      }
+    ],
+    exam: [
+      {
+        q: "“We were going to meet at five. Can we push it back to six?” 对方想怎么改？",
+        options: ["推迟一小时，改到六点", "推迟六小时，改到十一点", "提前一小时，改到四点", "取消这次见面"],
+        answer: 0,
+        why: "to six 给出新的见面时间六点。如果是推迟六小时，应该说 by six hours。"
+      },
+      {
+        q: "你邀请朋友今天吃午饭，他说 “Can I take a rain check?” 你想顺着他的意思再约一次。怎么回？",
+        options: ["Great, see you at noon today!", "Sure. Does next Tuesday work for you?", "No worries, I have an umbrella.", "It's sunny here, too."],
+        answer: 1,
+        why: "朋友想改天再约，询问下周二是否方便能自然地接续对话。"
+      }
+    ]
+  },
+  {
+    title: "餐厅点菜与结账",
+    en: "Dining Out",
+    cards: [
+      {
+        en: "Does this come with a side salad?",
+        zh: "这道菜配一份小沙拉吗？",
+        tip: "come with 用来询问一份餐点本身包含什么。a side salad 指随主菜搭配的小份沙拉。"
+      },
+      {
+        en: "Could I have the dressing on the side?",
+        zh: "沙拉酱可以另外放吗？",
+        tip: "酱料加 on the side 表示另装一份，方便自己控制用量。leave it off 才是不要加。"
+      },
+      {
+        en: "Could we split the bill evenly between the three of us?",
+        zh: "可以把账单分成三份，我们三个人平摊吗？",
+        tip: "split the bill 表示分摊账单。加上 evenly 可以明确每个人付相同金额。"
+      }
+    ],
+    quiz: [
+      {
+        q: "你想知道三明治本身是否配薯条。怎么问最直接？",
+        options: ["Could I order another side of fries?", "Could I have it without fries?", "Does the sandwich come with fries?", "Could I swap the fries for a salad?"],
+        answer: 2,
+        why: "come with fries 询问是否随餐附带薯条。order another side 表示再单点一份配菜。"
+      },
+      {
+        q: "“The sauce on the side, please.” 你希望服务员怎么上酱汁？",
+        options: ["把酱汁单独装好端上来", "完全不提供酱汁", "只加一半酱汁", "把酱汁拌进菜里"],
+        answer: 0,
+        why: "on the side 用在酱汁上表示分开盛放，客人可以自己决定加多少。"
+      },
+      {
+        q: "两人点的菜价格不同，但想各付总价的一半。哪句最清楚？",
+        options: ["Could we each pay for what we ordered?", "Could I pay for both of us?", "Could we see the menu again?", "Could we split the bill evenly?"],
+        answer: 3,
+        why: "evenly 明确表示均分。each pay for what we ordered 是各自支付自己所点餐品的费用。"
+      }
+    ],
+    exam: [
+      {
+        q: "“The steak comes with potatoes. A side salad is extra.” 只付牛排标价，能吃到哪些食物？",
+        options: ["只有牛排", "牛排和土豆", "牛排和沙拉", "牛排、土豆和沙拉"],
+        answer: 1,
+        why: "comes with potatoes 表示土豆已包含在内。is extra 在这里表示需要另付费。"
+      },
+      {
+        q: "你想要沙拉酱另放，结账时大家平摊。哪一组表达最准确？",
+        options: ["No dressing. Separate bills for what we ordered.", "Extra dressing. I'll pay for everyone.", "Dressing on the side. Let's split the bill evenly.", "Dressing mixed in. Let's split the bill evenly."],
+        answer: 2,
+        why: "on the side 表示另放，split the bill evenly 表示平摊。mixed in 则表示已拌入。"
+      }
+    ]
+  },
+  {
+    title: "买衣服与退换货",
+    en: "Shopping and Returns",
+    cards: [
+      {
+        en: "Do you have this jacket in a size up?",
+        zh: "这件夹克有大一号的吗？",
+        tip: "a size up 指大一号，a size down 指小一号。想直接说尺码，可以用 in a medium。"
+      },
+      {
+        en: "It's a bit tight across the shoulders.",
+        zh: "这件衣服肩膀那里有点紧。",
+        tip: "tight 表示紧，loose 表示宽松。across the shoulders 指横跨两肩的部位。"
+      },
+      {
+        en: "Could I exchange this for a different color?",
+        zh: "这件可以换成别的颜色吗？",
+        tip: "exchange A for B 表示拿 A 换 B。要把钱退回来时可以说 I'd like a refund."
+      }
+    ],
+    quiz: [
+      {
+        q: "你试穿了 M 码，想试大一号。哪句最合适？",
+        options: ["Do you have this in a size up?", "Do you have this in a size down?", "Could I try the same size again?", "Do you have a shorter version?"],
+        answer: 0,
+        why: "a size up 指比当前尺码大一号。a size down 则是小一号。"
+      },
+      {
+        q: "“The sleeves are fine, but it's tight across the shoulders.” 哪里不合身？",
+        options: ["袖子太长", "腰部太松", "肩部太宽", "肩部太紧"],
+        answer: 3,
+        why: "The sleeves are fine 表示袖子合适。but 后的 tight across the shoulders 点出肩部太紧。"
+      },
+      {
+        q: "你想用蓝色款换黑色款。Could I exchange the blue one ___ the black one?",
+        options: ["from", "for", "of", "by"],
+        answer: 1,
+        why: "exchange A for B 中，A 是要交回的东西，B 是想换到的东西。"
+      }
+    ],
+    exam: [
+      {
+        q: "店员说 “We can offer an exchange, but we can't give you a refund.” 你可以怎么办？",
+        options: ["要求现金退款", "要求原路退款", "按店铺规定换货", "保留原商品并拿回全款"],
+        answer: 2,
+        why: "an exchange 是换货，a refund 是退款。店员明确表示只接受换货。"
+      },
+      {
+        q: "“These jeans are a little loose around the waist. Could I try a size down?” 顾客的需求是什么？",
+        options: ["腰部偏松，试小一号", "腰部偏紧，试大一号", "裤腿偏短，试长款", "裤腿偏长，要求退款"],
+        answer: 0,
+        why: "loose around the waist 表示腰部偏松，a size down 表示小一号。"
+      }
+    ]
+  },
+  {
+    title: "机场转机与行李",
+    en: "Connecting Flights",
+    cards: [
+      {
+        en: "Will my bag be checked through to Toronto?",
+        zh: "我的行李会直接托运到多伦多吗？",
+        tip: "check a bag through to… 指将行李直挂到某个目的地。这里用被动语态询问行李的安排。"
+      },
+      {
+        en: "Do I need to pick up my luggage and recheck it here?",
+        zh: "我需要在这里取出行李，再重新托运吗？",
+        tip: "在机场，pick up 行李是提取行李，recheck 是再次办理托运。luggage 是不可数名词，后面用 it 指代。"
+      },
+      {
+        en: "I'm worried I might miss my connecting flight.",
+        zh: "我担心可能赶不上下一程航班。",
+        tip: "connecting flight 指衔接上一程的航班。might 表示存在这种可能，目前还没有确定。"
+      }
+    ],
+    quiz: [
+      {
+        q: "你在伦敦转机，终点是罗马。要确认行李能否直挂到终点，该问什么？",
+        options: ["Can I pick up my bag in London?", "Will my bag be checked through to Rome?", "Where do I check in for London?", "How much does an extra bag cost?"],
+        answer: 1,
+        why: "checked through to 后面接想让行李直达的地点，这里是最终目的地 Rome。"
+      },
+      {
+        q: "工作人员说 “Pick up your luggage here and recheck it at counter five.” 你应该怎么做？",
+        options: ["直接去五号登机口", "在五号柜台取行李后离开", "先取行李，再到五号柜台重新托运", "去五号转盘等候行李"],
+        answer: 2,
+        why: "pick up 和 recheck 是两个先后进行的动作。counter five 是五号柜台，gate five 才是五号登机口。"
+      },
+      {
+        q: "“I might miss my connecting flight.” 这句话说明了什么？",
+        options: ["说话人有可能赶不上下一程飞机", "说话人已经错过了飞机", "下一程航班已取消", "下一程航班确定会延误"],
+        answer: 0,
+        why: "might 描述尚未确定的可能性。已经错过飞机可以说 I missed my flight."
+      }
+    ],
+    exam: [
+      {
+        q: "“Your bag is checked through to Madrid. You don't need to collect it in Paris.” 在巴黎转机时，工作人员说行李怎么处理？",
+        options: ["先提取再托运", "到巴黎后必须提取", "在巴黎补交行李费", "行李直挂马德里，在巴黎无需提取"],
+        answer: 3,
+        why: "checked through to Madrid 说明直挂地点。don't need to collect it 表示在巴黎不必取行李。"
+      },
+      {
+        q: "上一程航班晚点，你担心赶不上转机，想问工作人员能否帮你改订更晚的航班。怎么说？",
+        options: ["I missed my flight yesterday. Can I get a refund?", "I might miss my connection. Could you put me on a later flight?", "My bag is missing. Where can I report it?", "I have plenty of time. Can I take an earlier flight?"],
+        answer: 1,
+        why: "miss my connection 是错过转机，put me on a later flight 是把我安排到更晚的航班上。"
+      }
+    ]
+  },
+  {
+    title: "居家报修与跟进",
+    en: "Getting Repairs Done",
+    cards: [
+      {
+        en: "The tap in the kitchen has been dripping since last night.",
+        zh: "厨房的水龙头从昨晚开始一直在滴水。",
+        tip: "has been dripping 强调滴水持续到现在。since 接起点，for 接时长。tap 在美式英语里也常说 faucet。"
+      },
+      {
+        en: "Could you send someone over to take a look?",
+        zh: "能派个人过来看看吗？",
+        tip: "send someone over 表示派人过来。take a look 在报修时指先来查看情况。"
+      },
+      {
+        en: "I'm calling to follow up on the repair request I made on Monday.",
+        zh: "我打电话是想问问周一提交的报修申请进展如何。",
+        tip: "follow up on 后面接之前已经提过的事情。加上提交日期，方便对方查找记录。"
+      }
+    ],
+    quiz: [
+      {
+        q: "The kitchen tap has been dripping ___ yesterday morning.",
+        options: ["for", "during", "by", "since"],
+        answer: 3,
+        why: "yesterday morning 是滴水开始的时间点，前面用 since。for 后面可以接 two days 这样的时长。"
+      },
+      {
+        q: "物业说 “We'll send someone over to take a look this afternoon.” 他们承诺了什么？",
+        options: ["今天下午派人过来检查", "今天下午一定修好", "明天更换设备", "今天下午退还维修费"],
+        answer: 0,
+        why: "send someone over 是派人过来，take a look 只承诺查看情况，尚未承诺具体的完工时间。"
+      },
+      {
+        q: "你上周已经报修，今天想打电话问进度。哪句最合适？",
+        options: ["I'd like to cancel my repair request.", "I'd like to report a new problem.", "I'm calling to follow up on last week's repair request.", "I'd like to change my billing address."],
+        answer: 2,
+        why: "follow up on 表示跟进已提出的事项。report a new problem 则是报告一个新问题。"
+      }
+    ],
+    exam: [
+      {
+        q: "暖气已经坏了三天，目前仍未恢复。哪句能准确说明这一情况？",
+        options: ["The heating was fixed three days ago.", "The heating hasn't been working for three days.", "The heating will be off in three days.", "The heating has been working since Monday."],
+        answer: 1,
+        why: "hasn't been working 表示至今还没有正常运转，for three days 表示这种情况已经持续三天。"
+      },
+      {
+        q: "“I'm following up on yesterday's request. Could you send someone over before noon?” 来电者想做什么？",
+        options: ["取消昨天的申请", "中午以后再提交申请", "通知对方维修已经完成", "跟进昨天的申请，希望中午前有人上门"],
+        answer: 3,
+        why: "following up on yesterday's request 是跟进昨天的申请。before noon 指中午之前，send someone over 是派人上门。"
+      }
+    ]
+  }
+];
+</script>
+<script>const business = [
+  {
+    title: '主持高效会议',
+    en: 'Leading a Meeting',
+    cards: [
+      {
+        en: 'The aim of this meeting is to agree on a launch date.',
+        zh: '这次会议的目标是敲定上线日期。',
+        tip: '用 agree on 引出需要共同确定的事项。表示同意某人的看法时用 agree with。'
+      },
+      {
+        en: 'Priya, could you weigh in on the staffing issue?',
+        zh: '普里娅，你能谈谈对人员配置问题的看法吗？',
+        tip: 'weigh in on 表示就某事发表意见。点名邀请对方发言时，用 could you 听起来更自然。'
+      },
+      {
+        en: 'Let’s set pricing aside for now and get back to the timeline.',
+        zh: '我们先把定价放一放，回到时间安排上来。',
+        tip: 'set ... aside for now 表示暂时搁置。再用 get back to 加原议题，把讨论拉回正轨。'
+      }
+    ],
+    quiz: [
+      {
+        q: 'We need to agree ___ a budget before we hire anyone.',
+        options: ['with', 'on', 'at', 'from'],
+        answer: 1,
+        why: '这里的预算是双方要共同确定的事项，用 agree on a budget。'
+      },
+      {
+        q: '你想听听法务团队对这份合同的看法。哪句最合适？',
+        options: ['Could Legal sign off on the contract?', 'Could Legal set the contract aside?', 'Could Legal draw up the contract?', 'Could Legal weigh in on the contract?'],
+        answer: 3,
+        why: 'weigh in on 是发表意见。sign off on 是正式批准，draw up 是起草，都超出了征求意见的范围。'
+      },
+      {
+        q: '“Let’s set hiring aside for now and get back to sales.” 主持人打算怎么做？',
+        options: ['暂缓讨论招聘，继续谈销售', '立刻为销售部门招人', '取消招聘计划，削减销售预算', '暂停销售工作，集中讨论招聘'],
+        answer: 0,
+        why: 'for now 表明只是暂时搁置招聘议题，get back to sales 表明接下来要回到销售话题。'
+      }
+    ],
+    exam: [
+      {
+        q: '“I’d like Finance to weigh in on the forecast before we agree on a target.” 下一步是什么？',
+        options: ['请财务部批准既定目标', '由财务部单独制定目标', '先请财务部就预测发表意见', '先敲定目标，再咨询财务部'],
+        answer: 2,
+        why: 'weigh in on the forecast 是就预测发表意见，before 表明征求意见发生在商定目标之前。'
+      },
+      {
+        q: '团队正在讨论交付日期，却聊起了差旅。怎样把讨论拉回原议题？',
+        options: ['Let’s get back to the delivery date.', 'Let’s set the delivery date aside for now.', 'Could you weigh in on travel costs?', 'Could we agree on a travel policy first?'],
+        answer: 0,
+        why: 'get back to the delivery date 明确要求继续讨论交付日期。set ... aside 会把这个议题暂时搁置。'
+      }
+    ]
+  },
+  {
+    title: '跟进商务邮件',
+    en: 'Following Up by Email',
+    cards: [
+      {
+        en: 'I’m following up on the proposal I sent last week.',
+        zh: '我想跟进一下上周发给您的方案。',
+        tip: 'follow up on 后接待跟进的事项。想说明联系谁时，可用 follow up with someone。'
+      },
+      {
+        en: 'I’d appreciate it if you could send your comments by noon on Friday.',
+        zh: '如果您能在周五中午前反馈意见，我将非常感谢。',
+        tip: 'I’d appreciate it if you could ... 是礼貌请求的常用句式。by 引出最迟时间，包含该时间点。'
+      },
+      {
+        en: 'The attached quote supersedes the one dated 3 May.',
+        zh: '附件中的报价单取代了 5 月 3 日的版本。',
+        tip: 'supersede 表示正式取代旧版本。写清旧文件的日期或版本号，可以避免对方误用。'
+      }
+    ],
+    quiz: [
+      {
+        q: 'I’ll follow up ___ the supplier ___ the missing invoice.',
+        options: ['on / with', 'to / at', 'with / on', 'on / for'],
+        answer: 2,
+        why: '供应商是联系对象，用 with。缺失的发票是待跟进事项，用 on。'
+      },
+      {
+        q: 'I’d appreciate ___ if you could confirm receipt.',
+        options: ['it', 'that', 'one', 'so'],
+        answer: 0,
+        why: '在 I’d appreciate it if ... 中，it 作形式宾语，if 从句说明希望对方做什么。'
+      },
+      {
+        q: '“Version 4 supersedes version 3.” 应该使用哪个版本？',
+        options: ['仍用第 3 版', '两版任选', '合并两版后使用', '改用第 4 版'],
+        answer: 3,
+        why: 'supersede 的主语是新版本，宾语是被取代的版本，所以第 4 版是现行版本。'
+      }
+    ],
+    exam: [
+      {
+        q: '客户说 “Please send the draft by 2 p.m. on Tuesday.” 哪个是最迟合规发送时间？',
+        options: ['周一下午 2 点', '周二下午 2 点', '周二下午 3 点', '周三中午 12 点'],
+        answer: 1,
+        why: 'by 2 p.m. on Tuesday 表示最迟在周二下午 2 点。周一也符合要求，但不是最迟时间。'
+      },
+      {
+        q: '你要跟进上月提交的申请，并说明随信附上的文件取代了原件。哪句准确？',
+        options: ['I’m withdrawing last month’s application. Please keep the original.', 'I’m following up on last month’s application. The attachment supplements the original.', 'I’m following up on last month’s application. The attachment supersedes the original.', 'I’m resubmitting last month’s application. The original supersedes the attachment.'],
+        answer: 2,
+        why: 'follow up on 对应跟进，supersedes 表示取代。supplements 表示补充，原件仍有用。'
+      }
+    ]
+  },
+  {
+    title: '协调跨区日程',
+    en: 'Scheduling Across Time Zones',
+    cards: [
+      {
+        en: 'Could we bring the review forward from Thursday to Tuesday of the same week?',
+        zh: '我们能把评审会从周四提前到同一周的周二吗？',
+        tip: 'bring ... forward 表示提前。用 from 和 to 同时写清原时间与新时间，减少误解。'
+      },
+      {
+        en: 'We’ve pushed the call back by an hour, to 4 p.m. Singapore time.',
+        zh: '我们把电话会议推迟了一小时，改到新加坡时间下午 4 点。',
+        tip: 'push ... back 表示推迟。by 后接推迟的时长，to 后接调整后的时间。'
+      },
+      {
+        en: 'Would 9 a.m. London time work for you, or would you prefer a later slot?',
+        zh: '伦敦时间上午 9 点您方便吗？还是晚一点更合适？',
+        tip: 'Would ... work for you? 可以询问某个时间是否合适。slot 是日程表里可供安排的一段时间。'
+      }
+    ],
+    quiz: [
+      {
+        q: '“The briefing has been brought forward by two hours.” 原定下午 3 点，现在几点开？',
+        options: ['下午 5 点', '下午 2 点', '下午 1 点', '上午 11 点'],
+        answer: 2,
+        why: 'brought forward 表示提前。从下午 3 点往前推两小时，就是下午 1 点。'
+      },
+      {
+        q: 'We pushed the demo back ___ 30 minutes, ___ 11 a.m.',
+        options: ['to / by', 'by / to', 'at / for', 'on / at'],
+        answer: 1,
+        why: 'by 30 minutes 说明推迟了多久，to 11 a.m. 说明改到了几点。'
+      },
+      {
+        q: '你想询问纽约时间上午 10 点对方是否方便，并给对方选择余地。应当怎么说？',
+        options: ['I’ve booked the 10 a.m. slot in New York.', 'We can only meet at 10 a.m. New York time.', 'Please confirm that you’ll work until 10 a.m. New York time.', 'Would 10 a.m. New York time work for you, or would you prefer another slot?'],
+        answer: 3,
+        why: 'work for you 询问时间是否方便，another slot 让对方可以另选时段。work until 是工作到某时。'
+      }
+    ],
+    exam: [
+      {
+        q: '“Our 2 p.m. call was pushed back by an hour, then brought forward by 15 minutes.” 最终几点开会？',
+        options: ['下午 2 点 45 分', '下午 1 点 15 分', '下午 3 点 15 分', '下午 1 点 45 分'],
+        answer: 0,
+        why: '先从下午 2 点推迟到 3 点，再提前 15 分钟，最终为下午 2 点 45 分。'
+      },
+      {
+        q: '周五的评审会要提前到同一周的周三。哪封通知表达准确？',
+        options: ['We’ve pushed the review back from Wednesday to Friday.', 'We’ve kept the Friday slot and added a Wednesday review.', 'We’ve cancelled Wednesday’s review and kept Friday’s.', 'We’ve brought Friday’s review forward to Wednesday.'],
+        answer: 3,
+        why: 'bring Friday’s review forward to Wednesday 表明原定周五，只是提前到周三，没有增开会议。'
+      }
+    ]
+  },
+  {
+    title: '汇报业绩数据',
+    en: 'Reporting Results',
+    cards: [
+      {
+        en: 'Revenue rose by 12% to $5.6 million.',
+        zh: '营收增长了 12%，达到 560 万美元。',
+        tip: 'rise by 表示增长幅度，rise to 表示增长后的数值。两者可以放在同一句中。'
+      },
+      {
+        en: 'Our operating margin fell from 18% to 15%, a drop of three percentage points.',
+        zh: '我们的营业利润率从 18% 降到 15%，下降了 3 个百分点。',
+        tip: '两个百分数直接相减得到的差值用 percentage points。相对变化率才用 percent。'
+      },
+      {
+        en: 'Orders were up 8% year over year but flat quarter over quarter.',
+        zh: '订单量同比增长 8%，与上一季度持平。',
+        tip: 'year over year 与去年同期比较，quarter over quarter 与上一季度比较。flat 表示基本没有变化。'
+      }
+    ],
+    quiz: [
+      {
+        q: '销量从 100 件升到 120 件。Sales rose ___ 20% ___ 120 units.',
+        options: ['to / by', 'from / by', 'at / from', 'by / to'],
+        answer: 3,
+        why: '20% 是增幅，用 by。120 件是最终销量，用 to。'
+      },
+      {
+        q: 'Conversion rose from 4% to 6%. 如何表达两者的绝对差值？',
+        options: ['a rise of 2 percent', 'a rise of 2 percentage points', 'a rise of 50 percentage points', 'a rise to 2 percent'],
+        answer: 1,
+        why: '6% 减去 4% 是 2 个百分点。若要说明相对增幅，则是 2 除以 4，等于 50%。'
+      },
+      {
+        q: '“Q3 sales were flat year over year.” 比较的是哪两个时期？',
+        options: ['今年第三季度与去年第三季度', '今年第三季度与今年第二季度', '今年全年与去年全年', '今年第三季度与去年第四季度'],
+        answer: 0,
+        why: 'Q3 是第三季度。year over year 要拿同一季度和上一年同期作比较。'
+      }
+    ],
+    exam: [
+      {
+        q: '“Retention was flat quarter over quarter but up five percentage points year over year.” 哪项准确？',
+        options: ['留存率环比增加 5 个百分点，同比持平', '留存率环比持平，同比相对增长 5%', '留存率环比持平，同比增加 5 个百分点', '留存率同比和环比都增长 5%'],
+        answer: 2,
+        why: 'flat quarter over quarter 是与上季度持平。five percentage points 指 5 个百分点，比较基准是去年同期。'
+      },
+      {
+        q: 'Costs fell by 10% to $90,000. 降本前的成本是多少？',
+        options: ['$100,000', '$99,000', '$81,000', '$90,000'],
+        answer: 0,
+        why: 'fell by 10% 表示减少一成，to $90,000 是调整后的成本。原成本为 90,000 除以 90%，即 100,000 美元。'
+      }
+    ]
+  },
+  {
+    title: '预警项目风险',
+    en: 'Flagging Project Risks',
+    cards: [
+      {
+        en: 'I’d like to flag a potential delay in customs clearance.',
+        zh: '我想提醒大家，清关可能会延误。',
+        tip: 'flag 表示提请注意。用 potential 说明有这种可能，避免把风险说成已经发生的事实。'
+      },
+      {
+        en: 'To mitigate the risk, we’ve lined up a second supplier.',
+        zh: '为了降低风险，我们已经联系好第二家供应商。',
+        tip: 'mitigate 表示减轻风险或影响。line up 在这里指提前物色并安排好资源。'
+      },
+      {
+        en: 'If the issue remains unresolved by noon, we’ll escalate it to the director.',
+        zh: '如果到中午问题仍未解决，我们会将此事上报总监处理。',
+        tip: 'escalate an issue to someone 指把问题交给更高层级处理。if 从句可以写清触发条件。'
+      }
+    ],
+    quiz: [
+      {
+        q: '“I’d like to flag a potential shortage.” 能确定的信息是什么？',
+        options: ['短缺已经发生', '有人提醒可能出现短缺', '短缺已经解决', '短缺问题已上报董事会'],
+        answer: 1,
+        why: 'flag 表示提醒，potential 表示潜在的。这句话没有确认短缺已经发生，也没有说明是否上报。'
+      },
+      {
+        q: 'We split the order between two factories to ___ the risk of disruption. 目的是降低风险。',
+        options: ['compound', 'disregard', 'mitigate', 'understate'],
+        answer: 2,
+        why: 'mitigate 表示减轻。compound 是加剧，disregard 是忽视，understate 是轻描淡写。'
+      },
+      {
+        q: '哪个表达表示把未解决的投诉交给上级处理？',
+        options: ['escalate the complaint to a manager', 'dismiss the complaint as unfounded', 'withdraw the complaint in writing', 'log the complaint for future reference'],
+        answer: 0,
+        why: 'escalate ... to a manager 是把问题提交给经理处理。log 只表示登记，未必上报。'
+      }
+    ],
+    exam: [
+      {
+        q: '“We’ve lined up a backup supplier but haven’t placed an order yet.” 当前进展如何？',
+        options: ['备用供应商已经发货', '已向备用供应商下单', '尚未寻找备用供应商', '已安排好备用供应商，尚未下单'],
+        answer: 3,
+        why: 'lined up 表明资源已安排好，haven’t placed an order yet 明确说明订单尚未发出。'
+      },
+      {
+        q: '“If the outage lasts more than an hour, escalate it to IT management.” 故障已持续 70 分钟且仍未恢复。按要求该怎么办？',
+        options: ['再等满一个小时', '立即上报 IT 管理层', '关闭故障记录', '只通知终端用户'],
+        answer: 1,
+        why: 'more than an hour 是超过一小时。70 分钟已满足条件，应把问题上报给 IT 管理层。'
+      }
+    ]
+  },
+  {
+    title: '谈判与条件交换',
+    en: 'Negotiating Terms',
+    cards: [
+      {
+        en: 'We could offer a 5% discount provided that you commit to a two-year contract.',
+        zh: '如果贵方承诺签两年合同，我们可以提供 5% 的折扣。',
+        tip: 'provided that 引出前提条件。用 could 提出有条件的方案，给双方留下谈判空间。'
+      },
+      {
+        en: 'Would you be willing to extend the warranty in exchange for a larger order?',
+        zh: '如果我们增加订购量，贵方愿意延长保修期吗？',
+        tip: 'in exchange for 后面接作为交换的条件。Would you be willing to ...? 让对方可以评估后再答复。'
+      },
+      {
+        en: 'The revised terms are subject to approval by our legal team.',
+        zh: '修订后的条款须经我方法务团队批准。',
+        tip: 'be subject to approval 说明方案尚有审批条件。可用 by 明确由谁审批。'
+      }
+    ],
+    quiz: [
+      {
+        q: '“We can waive the fee provided that you pay in full today.” 免除费用的条件是什么？',
+        options: ['今天支付定金', '明天一次付清', '今天全额付款', '今天签署意向书'],
+        answer: 2,
+        why: 'provided that 后面是条件。in full 表示全额，today 限定了付款日期。'
+      },
+      {
+        q: 'We’re offering faster delivery in exchange ___ a longer contract.',
+        options: ['with', 'to', 'of', 'for'],
+        answer: 3,
+        why: 'in exchange for 表示以某项条件作为交换。这里用更快交货来换取更长的合同期。'
+      },
+      {
+        q: '“This offer is subject to board approval.” 最准确的理解是？',
+        options: ['董事会已经批准报价', '报价须经董事会批准', '董事会无权审议报价', '董事会已经否决报价'],
+        answer: 1,
+        why: 'subject to board approval 把董事会批准列为条件，单凭这句话无法推断审批结果。'
+      }
+    ],
+    exam: [
+      {
+        q: '你方愿意以预付款换取更低单价。哪句话准确表达这一提议？',
+        options: ['We could pay upfront in exchange for a lower unit price.', 'We could lower our unit price in exchange for payment upfront.', 'We could pay in arrears in exchange for a lower unit price.', 'We could pay upfront provided that the unit price stays unchanged.'],
+        answer: 0,
+        why: 'pay upfront 是预付，in exchange for 后接希望换取的条件。以 We could lower our unit price 开头会把双方角色对调。'
+      },
+      {
+        q: '“We could ship on Friday provided that we receive the deposit by Wednesday. This is also subject to warehouse approval.” 周二已付定金，仓库尚未批准。能否确认周五发货？',
+        options: ['可以，定金是唯一条件', '可以，仓库审批可后补', '还不能，仍须仓库批准', '不能，因为周二付款过早'],
+        answer: 2,
+        why: 'by Wednesday 允许周二付款。但 also subject to 引出另一项条件，仓库审批尚未完成。'
+      }
+    ]
+  },
+  {
+    title: '委婉表达异议',
+    en: 'Disagreeing Constructively',
+    cards: [
+      {
+        en: 'I see your point, but I’m not convinced the savings justify the risk.',
+        zh: '我理解你的观点，但我还不确定这笔节省是否值得我们冒险。',
+        tip: 'I see your point 承认对方的理由，I’m not convinced ... 则表明自己仍有保留。'
+      },
+      {
+        en: 'Could you walk me through the assumptions behind that forecast?',
+        zh: '能详细讲讲这项预测依据的假设吗？',
+        tip: 'walk someone through something 是按步骤向某人讲解。询问假设有助于把分歧聚焦到依据上。'
+      },
+      {
+        en: 'What if we ran a small pilot before rolling it out nationwide?',
+        zh: '要不先做个小规模试点，再向全国推广？',
+        tip: 'What if we 加动词过去式可以委婉地提出设想。run a pilot 是开展试点，roll out 是正式推广。'
+      }
+    ],
+    quiz: [
+      {
+        q: '“I see your point, but I’m not convinced this will scale.” 说话人是什么态度？',
+        options: ['理解对方，但怀疑方案能否扩大规模', '赞成马上全面推广', '完全没听懂对方的观点', '确信方案绝对无法扩大规模'],
+        answer: 0,
+        why: 'I see your point 表示理解。not convinced 表明仍有疑虑，并未断言方案一定会失败。'
+      },
+      {
+        q: 'Could you walk us ___ the calculation step by step?',
+        options: ['into', 'through', 'over', 'along'],
+        answer: 1,
+        why: 'walk us through the calculation 表示给我们逐步讲解计算过程，和 step by step 呼应。'
+      },
+      {
+        q: '如何委婉建议先试点，之后再正式推广？',
+        options: ['What if we skipped the pilot entirely?', 'Why don’t we launch nationwide today?', 'We should replace the pilot with a full rollout.', 'What if we ran a pilot before the full rollout?'],
+        answer: 3,
+        why: 'What if we ran ...? 提出试探性建议，before the full rollout 明确了先试点、后全面推广的顺序。'
+      }
+    ],
+    exam: [
+      {
+        q: '同事提出降本方案。你理解动机，但仍怀疑节省的金额是否值得承担风险。哪句最贴切？',
+        options: ['I’m convinced the savings justify the risk.', 'I see the rationale, but I’m not sure the savings justify the risk.', 'I see no reason to question the savings.', 'I don’t understand why we need to cut costs.'],
+        answer: 1,
+        why: 'I see the rationale 承认动机合理，but I’m not sure ... 具体说明对收益和风险的权衡仍有保留。'
+      },
+      {
+        q: '“Before we roll this out, could you walk us through the pilot results?” 团队希望先做什么？',
+        options: ['立即全面推广', '取消已经完成的试点', '不再讨论试点结果', '先听取对试点结果的详细说明'],
+        answer: 3,
+        why: 'walk us through the pilot results 是详细讲解试点结果。before 表明该步骤要在推广前完成。'
+      }
+    ]
+  },
+  {
+    title: '明确会后行动',
+    en: 'Agreeing on Next Steps',
+    cards: [
+      {
+        en: 'To recap, we’ve agreed to renew the lease for one year.',
+        zh: '简单回顾一下，我们已同意续租一年。',
+        tip: 'To recap 用来引出简短总结。agree to do something 指同意采取具体行动。'
+      },
+      {
+        en: 'Maya will take ownership of the migration and report back by Friday.',
+        zh: '玛雅将负责迁移工作，最迟周五汇报进展。',
+        tip: 'take ownership of 表示主动承担责任。report back by 后接反馈时间，未必是项目完工时间。'
+      },
+      {
+        en: 'Let’s reconvene next Tuesday to review the outstanding action items.',
+        zh: '我们下周二再开会，检查尚未完成的行动项。',
+        tip: 'reconvene 是再次开会。outstanding 修饰待办事项、款项等时，常指尚未处理或结清。'
+      }
+    ],
+    quiz: [
+      {
+        q: '你要回顾刚达成的决定。哪句最合适？',
+        options: ['Before we begin, let’s introduce ourselves.', 'On a separate note, I have a new proposal.', 'To recap, we’ve agreed to hire two analysts.', 'Let’s leave this decision for another day.'],
+        answer: 2,
+        why: 'To recap 引出总结，we’ve agreed to ... 表明团队已经达成决定。'
+      },
+      {
+        q: '“Ben will take ownership of testing and report back on Monday.” 这句话明确了什么？',
+        options: ['本负责测试，并于周一反馈', '本必须在周一前完成所有测试', '本周一才开始接手测试', '本只负责转交报告，无须负责测试'],
+        answer: 0,
+        why: 'take ownership of 表示负责，report back on Monday 指周一反馈，句中没有要求届时完成全部测试。'
+      },
+      {
+        q: '“Please list all outstanding action items.” 需要列出什么？',
+        options: ['表现最突出的员工', '已经完成的任务', '出色的业务成果', '仍待处理的行动项'],
+        answer: 3,
+        why: 'outstanding 的含义取决于语境。修饰 action items 时通常指尚未完成。'
+      }
+    ],
+    exam: [
+      {
+        q: '“Ava will take ownership of onboarding. We’ll reconvene on Thursday to review any outstanding issues.” 哪项符合会议安排？',
+        options: ['艾娃周四才开始负责入职培训', '周四要表彰出色的新员工', '艾娃负责入职培训，周四再讨论未决问题', '艾娃必须于周四前解决所有问题'],
+        answer: 2,
+        why: 'take ownership of 指承担责任，reconvene 是再开会，outstanding issues 是仍未解决的问题。'
+      },
+      {
+        q: '会议决定由李负责审计，最迟周三汇报进展，暂未确定完工日。哪条纪要最准确？',
+        options: ['Li will finish the audit by Wednesday.', 'Li will take ownership of the audit and report back by Wednesday.', 'Li will take ownership of the audit after Wednesday.', 'Li will assign the audit to someone else on Wednesday.'],
+        answer: 1,
+        why: 'report back by Wednesday 限定了汇报期限。finish the audit by Wednesday 会额外承诺审计完成日期。'
+      }
+    ]
+  }
+];
+</script>
+<script>// Three independent prompts for each track. m is the track index.
+const placement = [
+  {m:0, q:'Mia usually ___ to work, but today she is taking the train.', options:['drive','drives','driving','have driven'], answer:1, why:'usually 表示习惯。主语是 Mia，一般现在时用第三人称单数 drives。'},
+  {m:0, q:'We ___ the museum last Saturday.', options:['visit','have visited','visited','are visiting'], answer:2, why:'last Saturday 是已结束的具体时间，这里用一般过去时 visited。'},
+  {m:0, q:'How ___ luggage can I bring on board?', options:['much','many','few','more than'], answer:0, why:'luggage 是不可数名词，询问数量用 how much。要用 how many，可以说 how many bags。'},
+  {m:1, q:'By the time I reached the station yesterday, the train ___ already ___.', options:['has / left','is / leaving','will / leave','had / left'], answer:3, why:'火车在我到达之前就已开走，表示过去某一时刻之前发生的事，用过去完成时 had left。'},
+  {m:1, q:'If I ___ in your position right now, I would ask for more time.', options:['am','were','will be','have been'], answer:1, why:'这是对当前情况的假设。用 If I were… 搭配主句中的 would，常用来委婉地给建议。'},
+  {m:1, q:'“Despite a drop in orders, revenue rose.” 哪项与原句意思相同？', options:['Both orders and revenue fell.','Orders increased as revenue fell.','Orders fell, but revenue increased.','Revenue rose because orders rose.'], answer:2, why:'despite 表示“尽管”，引出反差。订单减少了，收入却上升了。'},
+  {m:2, q:'店员问 “For here or to go?” 你想打包带走，怎么回答？', options:['To go, please.','Just looking, thanks.','For here, please.','A table for two.'], answer:0, why:'to go 表示打包带走，for here 表示在店里吃。'},
+  {m:2, q:'“Could you drop me off just past the lights?” 乘客想在哪里下车？', options:['红绿灯之前','最近的地铁站','下一个街区的尽头','刚过红绿灯的地方'], answer:3, why:'drop someone off 表示让某人下车。just past the lights 指刚刚经过红绿灯的位置。'},
+  {m:2, q:'朋友回复 “Can I take a rain check on dinner?” 这句话表达了什么？', options:['想改成户外用餐','希望下次再约','打算支付晚餐费用','希望确认天气预报'], answer:1, why:'take a rain check 是委婉推迟邀约的说法，意思是这次不去，改天再约。'},
+  {m:3, q:'“Let’s table this item until Friday.” 接下来应该怎么做？', options:['今天完成表格','取消周五的会议','把这个议题留到周五再谈','周五前签好合同'], answer:2, why:'这里 until Friday 给出了明确的时间界限，表示暂缓讨论，留到周五再谈。'},
+  {m:3, q:'客户要求降价。哪句明确表示只有增加订购量，才能获得折扣？', options:['We can offer a discount only if you increase the order size.','We can offer a discount regardless of volume.','We are reviewing our current pricing.','We can increase the order size if you offer a discount.'], answer:0, why:'only if 引出必要条件。这里折扣的前提是客户增加订购量，注意区分双方各自的行动。'},
+  {m:3, q:'“The forecast is subject to board approval.” 这份预测目前处于什么状态？', options:['已获得董事会批准','已被董事会否决','不需要董事会审批','仍需董事会批准'], answer:3, why:'be subject to approval 表示须经批准，不能把这句话理解为已经得到批准。'}
+]
+</script>
+<script>window.pics={"avatar":"data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSIwIDAgODAgODAiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgZmlsbD0iI2ZmY2ZhMiIgc3Ryb2tlPSIjMzgyODIyIiBzdHJva2Utd2lkdGg9IjMuMyIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj4KPGNpcmNsZSBjeD0iNDAiIGN5PSI0MCIgcj0iNDAiIHN0cm9rZT0ibm9uZSIgZmlsbD0iI2M4ZTlmYSIvPgo8cGF0aCBkPSJNMTAgODRRMTEgNjIgNDAgNjJUNzAgODQiIGZpbGw9IiNmZjllM2EiLz4KPHBhdGggZD0iTTMyIDU3djhxOCAxMiAxNiAwdi04Ii8+CjxwYXRoIGQ9Ik0xNyAzOVExMSAxNiAzOSAxNlQ2NCAzOUM3NSAzNyA3MSA1MyA2MiA1MVE2MCA2NCA0MCA2NFQxOCA1MUMxMCA1NCA1IDM3IDE3IDM5Ii8+CjxwYXRoIGZpbGw9IiM1MTM2MjkiIGQ9Ik0xNyA0MVE3IDMzIDE2IDIwUTIxIDExIDMxIDExUTQxIDQgNTEgMTFRNjIgOCA2MiAxOVE3MyAyMyA2NCA0MUw1NiAyOFE0OSAzMyAzNSAyNlEyOSAzNSAxOCAzNFoiLz4KPHBhdGggZD0iTTI5IDQwdjRtMjItNHY0bS0xNiA2cTUgNSAxMCAwIi8+CjxwYXRoIGQ9Ik0yMyA0OGgzbTI4IDBoMyIgc3Ryb2tlPSIjZmU5MjZlIiBzdHJva2Utd2lkdGg9IjQiLz4KPC9zdmc+Cg==","calendar":"data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSIwIDAgNjQgNjQiIGZpbGw9Im5vbmUiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgc3Ryb2tlPSIjNDMzMTI3IiBzdHJva2Utd2lkdGg9IjMiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI+CjxnIHRyYW5zZm9ybT0icm90YXRlKC03IDMyIDMyKSI+CjxyZWN0IHg9IjgiIHk9IjEyIiB3aWR0aD0iNDgiIGhlaWdodD0iNDQiIHJ4PSI4IiBmaWxsPSIjZmZmZGY2Ii8+CjxwYXRoIGQ9Ik04IDI2di02cTAtOCA4LThoMzJxOCAwIDggOHY2WiIgZmlsbD0iI2ZmODU2NCIvPgo8cGF0aCBkPSJNMjAgN3YxME00NCA3djEwIiBzdHJva2Utd2lkdGg9IjQuNSIvPgo8cGF0aCBkPSJtMjEgNDEgNyA2IDE0LTEzIiBzdHJva2U9IiMzMjlhNzciIHN0cm9rZS13aWR0aD0iNSIvPgo8L2c+PC9zdmc+Cg==","case":"data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSIwIDAgMTQ0IDEyOCIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIiBzdHJva2U9IiMzOTJlNTQiIHN0cm9rZS13aWR0aD0iMy44IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiPgo8ZWxsaXBzZSBjeD0iNzQiIGN5PSIxMTUiIHJ4PSI1MyIgcnk9IjYiIGZpbGw9IiNhMDhiYzkiIG9wYWNpdHk9Ii4yNCIgc3Ryb2tlPSJub25lIi8+CjxnIHRyYW5zZm9ybT0icm90YXRlKDggNzIgNzMpIj4KPHBhdGggZD0iTTUzIDQ3VjM0UTUzIDI2IDYxIDI2SDg0UTkxIDI2IDkxIDM0VjQ3IiBzdHJva2Utd2lkdGg9IjEzIi8+CjxwYXRoIGQ9Ik01MyA0N1YzNFE1MyAyNiA2MSAyNkg4NFE5MSAyNiA5MSAzNFY0NyIgc3Ryb2tlLXdpZHRoPSI2IiBzdHJva2U9IiM5NTc5ZDEiLz4KPHJlY3QgeD0iMjMiIHk9IjQyIiB3aWR0aD0iMTAwIiBoZWlnaHQ9IjY1IiByeD0iMTAiIGZpbGw9IiM4YzdhY2IiLz4KPHBhdGggZD0iTTMzIDQzUTIyIDQzIDIyIDU0VjY3UTIyIDc3IDcyIDc3VDEyNCA2N1Y1NFExMjQgNDMgMTEzIDQzWiIgZmlsbD0iI2JiYWJmYyIvPgo8cGF0aCBkPSJNMzQgNThxMC02IDYtNmgxMiIgc3Ryb2tlPSIjZWZlYmZmIiBzdHJva2Utd2lkdGg9IjQuNyIvPgo8cmVjdCB4PSI2MiIgeT0iNjgiIHdpZHRoPSIyMSIgaGVpZ2h0PSIxOSIgcng9IjQuNSIgZmlsbD0iI2ZmY2U1NiIvPgo8cGF0aCBkPSJNNzIgNzZ2MyIgc3Ryb2tlLXdpZHRoPSIzIi8+CjxwYXRoIGQ9Ik0zMiA5MXYzcTAgNSA1IDVoOCIgc3Ryb2tlPSIjYjJhM2VkIiBzdHJva2Utd2lkdGg9IjQiLz4KPC9nPgo8cGF0aCBkPSJNMTE1IDE0cTEgMTAgMTAgMTEtOCAxLTEwIDExLTItMTAtMTAtMTEgOC0xIDEwLTExWiIgZmlsbD0iI2ZmZGI2OSIgc3Ryb2tlLXdpZHRoPSIyLjYiLz4KPHBhdGggZD0ibTMyIDI1LTUtN20xNSA2IDEtOW0tMjIgMTgtNi0zIiBzdHJva2U9IiNhMDg2ZDciIHN0cm9rZS13aWR0aD0iNC4zIi8+Cjwvc3ZnPgo=","cat":"data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSIwIDAgODAgNzYiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgZmlsbD0iI2ZmYjEzYiIgc3Ryb2tlPSIjM2YyOTFkIiBzdHJva2Utd2lkdGg9IjUiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI+CjxwYXRoIGQ9Ik04IDMzIDkgMTBROSA0IDE1IDdMMzAgMTZRNDAgMTMgNTAgMTZMNjUgN1E3MSA0IDcxIDEwTDcyIDMzUTkwIDcwIDQwIDcwVDggMzNaIi8+CjxwYXRoIGQ9Ik0xMCA1MVExMiA0MyAyMyA0M1E0MCAzMiA1NyA0M1E2OCA0MyA3MCA1MVE3MCA2NyA0MCA2N1QxMCA1MSIgZmlsbD0iI2ZmZjhlOCIgc3Ryb2tlPSJub25lIi8+CjxwYXRoIHN0cm9rZT0iI2Y0NzkyMSIgc3Ryb2tlLXdpZHRoPSIzLjYiIGQ9Im0zNCAxOSAxIDRtNS00djZtNi02LTEgNCIvPgo8cGF0aCBzdHJva2Utd2lkdGg9IjYiIGQ9Ik0yNSAzN3YzbTMwLTN2MyIvPgo8cGF0aCBkPSJNMzMgNDhxNCA1IDctMSAzIDYgNyAxIiBmaWxsPSJub25lIiBzdHJva2Utd2lkdGg9IjMuMyIvPgo8cGF0aCBzdHJva2U9IiNmZTkyNmUiIHN0cm9rZS13aWR0aD0iNCIgZD0iTTE4IDQ4aDVtMzQgMGg1Ii8+Cjwvc3ZnPgo=","coffee":"data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSIwIDAgMTQ0IDEyOCIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIiBzdHJva2U9IiM1MjMxMjMiIHN0cm9rZS13aWR0aD0iMy44IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiPgo8ZWxsaXBzZSBjeD0iNzIiIGN5PSIxMTMiIHJ4PSI1NCIgcnk9IjYiIGZpbGw9IiNlNDkyNDUiIG9wYWNpdHk9Ii4yMyIgc3Ryb2tlPSJub25lIi8+CjxwYXRoIGQ9Ik0xMDYgNTZoNXEyMCAwIDExIDE5LTUgMTAtMjMgMTEiIHN0cm9rZS13aWR0aD0iMTUiLz4KPHBhdGggZD0iTTEwNiA1Nmg1cTIwIDAgMTEgMTktNSAxMC0yMyAxMSIgc3Ryb2tlPSIjZmZmOWViIiBzdHJva2Utd2lkdGg9IjgiLz4KPHBhdGggZD0iTTE2IDEwMGgxMTBxLTcgMTMtMjkgMTNINDdxLTIyIDAtMzEtMTNaIiBmaWxsPSIjZmZiMjNlIi8+CjxwYXRoIGQ9Ik0yOSA0OEgxMDhRMTA5IDkwIDg2IDEwMEg1M1EyOCA5MSAyOSA0OCIgZmlsbD0iI2ZmZmRmNCIvPgo8cGF0aCBkPSJNOTUgNTZROTUgODUgNzcgOThIODZRMTAyIDg5IDEwNiA1NCIgZmlsbD0iI2ZmZTJhZiIgc3Ryb2tlPSJub25lIi8+CjxlbGxpcHNlIGN4PSI2OC41IiBjeT0iNDkiIHJ4PSIzOS41IiByeT0iOSIgZmlsbD0iI2ZmZmRmYSIvPgo8ZWxsaXBzZSBjeD0iNjkiIGN5PSI1MSIgcng9IjMwIiByeT0iNSIgZmlsbD0iIzljNTczMSIgc3Ryb2tlPSJub25lIi8+CjxwYXRoIGQ9Ik02OSA3MEM1OSA1OCA0MiA3NSA2OSA4OEM5NSA3NSA3OSA1OCA2OSA3MFoiIGZpbGw9IiNmZjg4NTMiIHN0cm9rZS13aWR0aD0iMi44Ii8+CjxwYXRoIGQ9Ik01OSAzMHEtNS01IDAtMTB0MC05bTE2IDE5cS00LTQgMS04dDEtNyIgc3Ryb2tlPSIjOTk2MjM2Ii8+CjxwYXRoIHN0cm9rZS13aWR0aD0iMi42IiBmaWxsPSIjZmZjYTM5IiBkPSJNMTEwIDE1cTIgMTEgMTEgMTItOSAxLTExIDEyLTItMTEtMTEtMTIgOS0xIDExLTEyWiIvPgo8cGF0aCBkPSJtMzQgMzUtNy01bTE1IDAtMi04IiBzdHJva2U9IiNmZGEwMmUiIHN0cm9rZS13aWR0aD0iNC4zIi8+Cjwvc3ZnPgo=","cup":"data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSIwIDAgNjQgNjQiIGZpbGw9Im5vbmUiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgc3Ryb2tlPSIjNDgzNDI3IiBzdHJva2Utd2lkdGg9IjMiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI+CjxwYXRoIGQ9Ik0xNiAxNkg0UTQgMzQgMjAgMzRNNDggMTZINjBRNjAgMzQgNDQgMzRNMjggMzhWNTBIMzZWMzgiIGZpbGw9IiNmZmFmNDIiLz4KPHBhdGggZD0iTTE0IDlINTBRNDkgNDIgMzIgNDJUMTQgOVoiIGZpbGw9IiNmZmNlNDIiLz4KPHBhdGggZD0ibTMyIDE2IDMgNiA3IDEtNSA1IDEgNi02LTMtNiAzIDEtNi01LTUgNy0xWiIgZmlsbD0iI2ZmZjViZiIgc3Ryb2tlLXdpZHRoPSIyIi8+CjxyZWN0IHg9IjE4IiB5PSI0OSIgd2lkdGg9IjI4IiBoZWlnaHQ9IjkiIHJ4PSIzIiBmaWxsPSIjZmZjMDRhIi8+PC9zdmc+Cg==","hero":"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA1NjAgMzAwIiBmaWxsPSJub25lIiBzdHJva2U9IiM0MTI5MjAiIHN0cm9rZS13aWR0aD0iNC41IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiPgo8c3R5bGU+QG1lZGlhKG1heC13aWR0aDozNDVweCl7LnBsYW50e2Rpc3BsYXk6bm9uZX19PC9zdHlsZT4KPGRlZnM+CiA8cGF0aCBpZD0ic3RhciIgZD0iTTAtMTVRMi0yIDEyIDBRMiAyIDAgMTVRLTIgMi0xMiAwUS0yLTIgMC0xNVoiLz4KIDxnIGlkPSJib29rIj4KICA8cGF0aCBkPSJNMTAgMEgxMjZRMTE2IDEyIDEyNiAyM0gxMFEtMSAyMy0xIDEyUS0xIDAgMTAgMCIgZmlsbD0iI2ZmZmNkZSIvPgogIDxwYXRoIGQ9Ik0xMjcgMEgxMFEtMSAwLTEgMTJRLTEgMjMgMTAgMjNIMTI3IiBzdHJva2Utd2lkdGg9IjkiLz4KICA8cGF0aCBkPSJNMTI3IDBIMTBRLTEgMC0xIDEyUS0xIDIzIDEwIDIzSDEyNyIgc3Ryb2tlPSJjdXJyZW50Q29sb3IiIHN0cm9rZS13aWR0aD0iNCIvPgogIDxwYXRoIGQ9Ik04NCAxMEgxMTdNNzAgMTVIMTExIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZT0iI2VmY2Y5ZSIvPgogPC9nPgo8L2RlZnM+CjxlbGxpcHNlIGN4PSIyOTUiIGN5PSIyNzUiIHJ4PSIyNDQiIHJ5PSIxMiIgZmlsbD0iI2Y2YWM0OSIgb3BhY2l0eT0iLjM4IiBzdHJva2U9Im5vbmUiLz4KPGcgc3Ryb2tlLXdpZHRoPSIzLjIiPgo8dXNlIGhyZWY9IiNzdGFyIiB4PSIxNDAiIHk9IjY4IiBmaWxsPSIjZmZjMzI2Ii8+Cjx1c2UgaHJlZj0iI3N0YXIiIHRyYW5zZm9ybT0idHJhbnNsYXRlKDExMSA4OSkgc2NhbGUoLjUzKSIgZmlsbD0iI2ZmZmNkZSIvPgo8dXNlIGhyZWY9IiNzdGFyIiB0cmFuc2Zvcm09InRyYW5zbGF0ZSg0MjcgMTU1KSBzY2FsZSguODMpIiBmaWxsPSIjZmZhZjM3Ii8+Cjx1c2UgaHJlZj0iI3N0YXIiIHRyYW5zZm9ybT0idHJhbnNsYXRlKDUwOCAxMjUpIHNjYWxlKC42MikiIGZpbGw9IiNmZmYiLz4KPGcgc3Ryb2tlPSIjZWQ4ODNhIiBzdHJva2Utd2lkdGg9IjUiPjxwYXRoIGQ9Im0xODUgOTEtMTQtOG0xMiAyNC0xNiAybTIzOS04MSA4LTExbTQgMjIgMTQtNiIvPjwvZz4KPC9nPgo8IS0tIFNwZWVjaCBiYWxsb29uIC0tPgo8ZyB0cmFuc2Zvcm09InJvdGF0ZSgtOSA4MSAxNDQpIiBzdHJva2Utd2lkdGg9IjMuNiI+CjxwYXRoIGQ9Ik0xMTkgMTcwUTEwMCAxODIgNjcgMTc3Qy00IDE2NyA3IDk5IDc3IDk4QzE0MCA5NCAxNjYgMTM4IDEzNCAxNjBMMTQ1IDE3OFoiIGZpbGw9IiNmZmZlZjYiLz4KPGcgc3Ryb2tlLXdpZHRoPSI1Ij4KPHBhdGggZD0iTTQ0IDEyNnYyNG0xNS0yNHYyNG0tMTQtMTIgMTMtMU02OCAxNDNxMTQgMSAxMi01Yy0xLTgtMTQtNS0xMiA2cTIgMTEgMTMgNG04LTI0IDEgMjFxMCA1IDQgNG02LTI2IDEgMjFxMCA1IDQgNCIvPgo8ZWxsaXBzZSBjeD0iMTE3IiBjeT0iMTQxIiByeD0iNyIgcnk9IjgiLz4KPC9nPgo8L2c+CjwhLS0gcGxhbnQgLS0+PGcgY2xhc3M9InBsYW50Ij4KPGcgc3Ryb2tlLXdpZHRoPSI0Ij4KPHBhdGggZmlsbD0iIzdkYzk5ZCIgZD0iTTQ3NSAyMzBRNDI1IDIxOSA0NDMgMTg3UTQ1NyAxNzIgNDc2IDIwMVE0NjggMTUzIDQ5MCAxNTJRNTE0IDE1MiA0OTggMjAyUTUyNSAxNjUgNTM1IDE4N1E1NDQgMjE0IDQ5MyAyMzFaIi8+CjxwYXRoIGQ9Im00NjQgMjA2IDE0IDE4bTEyLTQ5LTQgNDltMjgtMjQtMTkgMjQiIHN0cm9rZT0iIzMxNzk1YSIgc3Ryb2tlLXdpZHRoPSIzIi8+CjxwYXRoIGZpbGw9IiNmZmZiZWMiIGQ9Ik00NTEgMjI0SDUyMUw1MTQgMjYzUTUxMyAyNzQgNTAxIDI3NEg0NzFRNDU5IDI3NCA0NTggMjY0WiIvPgo8cGF0aCBmaWxsPSIjYjJkY2VmIiBzdHJva2U9Im5vbmUiIGQ9Ik00NTUgMjM4aDYybC0yIDloLTU4em01IDIycTEgMTMgMTMgMTJoMjZxMTIgMCAxMy0xMloiLz4KPHJlY3QgeD0iNDQ3IiB5PSIyMjAiIHdpZHRoPSI3OCIgaGVpZ2h0PSIxOCIgcng9IjciIGZpbGw9IiNmZmZjZWUiLz4KPC9nPgo8L2c+PCEtLSB0YWlsIC0tPgo8cGF0aCBmaWxsPSIjZmZhYzM4IiBkPSJNMzI3IDIzMlEzODIgMjY1IDQwNiAyMDVDNDI2IDE1MiA0ODEgMTkzIDQ0MSAyNDNRNDEzIDI4MyAzMzIgMjcwWiIvPgo8cGF0aCBkPSJNMzg5IDIzMnExNiA0IDI1IDMwbS0xMC01MHEyMyAyIDMwIDE2IiBzdHJva2U9IiNlZTcxMjciIHN0cm9rZS13aWR0aD0iMTIiIHN0cm9rZS1saW5lY2FwPSJidXR0Ii8+CjxwYXRoIGQ9Ik0zMjcgMjMyUTM4MiAyNjUgNDA2IDIwNUM0MjYgMTUyIDQ4MSAxOTMgNDQxIDI0M1E0MTMgMjgzIDMzMiAyNzBaIi8+CjwhLS0gYm9keSAtLT4KPHBhdGggZD0iTTIxMCAxNzJRMTU5IDIwOSAxNzEgMjYwUTE3NSAyNzYgMjA2IDI3NkgzNTVRMzkzIDI3NiAzODggMjQ2UTM4NiAyMDQgMzUxIDE3NVoiIGZpbGw9IiNmZmE1MzciLz4KPCEtLSBoZWFkcGhvbmVzIGFyY2ggLS0+CjxwYXRoIGQ9Ik0xNjYgMTQ0QzE0NS0yMiA0MDgtMzUgMzkyIDE0MyIgc3Ryb2tlLXdpZHRoPSIyMSIvPgo8cGF0aCBkPSJNMTY2IDE0NEMxNDUtMjIgNDA4LTM1IDM5MiAxNDMiIHN0cm9rZT0iIzYwYWVkYiIgc3Ryb2tlLXdpZHRoPSIxMiIvPgo8IS0tIGNhdCAtLT4KPGcgZmlsbD0iI2ZmYWYzOSI+PHBhdGggaWQ9ImhlYWQiIGQ9Ik0xODUgMTEyUTE4MSA4MCAxOTMgMzlDMTk4IDIyIDIxMSAyNCAyMjYgMzZMMjUzIDU1UTI3OCA1MCAzMDQgNTVMMzM5IDMxUTM2MiAxNiAzNjcgNDVRMzc1IDgxIDM3MyAxMTBDNDA5IDE3MyAzNTYgMjA1IDI4MyAyMDVDMjA1IDIwNSAxNTAgMTc3IDE4NSAxMTJaIiAvPjwvZz4KPHBhdGggZmlsbD0iI2ZmOGU3MSIgc3Ryb2tlLXdpZHRoPSIzLjgiIGQ9Ik0yMDIgODhxMC00NSA4LTQxbDI1IDE5cS0yMiAxMC0zMyAyMlptMTIxLTIzcTI3LTIyIDI5LTE4bDUgMzlxLTEyLTEzLTM0LTIxWiIvPgo8cGF0aCBzdHJva2U9IiNlZTczMjYiIHN0cm9rZS13aWR0aD0iMTAiIGQ9Im0yNTcgNjAgNCAxMm0xNy0xNHYxOW0yMC0xNy0zIDEyIi8+CjxwYXRoIGZpbGw9IiNmZmZiZWIiIHN0cm9rZT0ibm9uZSIgZD0iTTE4MSAxNTRRMTg1IDEyNiAyMjAgMTI2UTIzOCAxMjYgMjU3IDExNFEyNzkgMTAwIDMwMiAxMTRRMzIxIDEyNiAzMzggMTI2UTM3MiAxMjYgMzc3IDE1NFEzNjMgMjAyIDI4MiAyMDNRMTk3IDIwNCAxODEgMTU0Ii8+Cjx1c2UgaHJlZj0iI2hlYWQiIGZpbGw9Im5vbmUiLz4KPCEtLSBmYWNlIC0tPgo8ZyBmaWxsPSIjM2QyNjFjIiBzdHJva2U9Im5vbmUiPgo8ZWxsaXBzZSBjeD0iMjM1IiBjeT0iMTIyIiByeD0iNy44IiByeT0iMTEuMiIvPgo8ZWxsaXBzZSBjeD0iMzIxIiBjeT0iMTIyIiByeD0iNy44IiByeT0iMTEuMiIvPgo8Y2lyY2xlIGN4PSIyMzciIGN5PSIxMTgiIHI9IjIuMyIgZmlsbD0iI2ZmZiIvPjxjaXJjbGUgY3g9IjMyMyIgY3k9IjExOCIgcj0iMi4zIiBmaWxsPSIjZmZmIi8+CjxlbGxpcHNlIGN4PSIyMjEiIGN5PSIxNDQiIHJ4PSIxMyIgcnk9IjcuNSIgZmlsbD0iI2ZmOTM4MCIvPjxlbGxpcHNlIGN4PSIzMzUiIGN5PSIxNDQiIHJ4PSIxMyIgcnk9IjcuNSIgZmlsbD0iI2ZmOTM4MCIvPgo8L2c+CjxwYXRoIGZpbGw9IiNmYzg0NzciIHN0cm9rZS13aWR0aD0iMy43IiBkPSJNMjY1IDE0MlEyNjggMTY2IDI3OCAxNjZUMjkyIDE0MkwyNzggMTM2WiIvPgo8cGF0aCBmaWxsPSIjZmZmYmVkIiBkPSJNMjU5IDEzN3E5IDEyIDE5LTEgMTAgMTMgMjAgMSIvPgo8cGF0aCBmaWxsPSIjNDIyODFmIiBkPSJNMjc0IDEzMGg4bC00IDRaIiBzdHJva2Utd2lkdGg9IjQuNyIvPgo8cGF0aCBkPSJtMjAxIDE0MC0xMi00bTE0IDE2LTExIDFtMTY0LTEzIDEyLTRtLTE0IDE2IDEyIDEiIHN0cm9rZS13aWR0aD0iMyIvPgo8ZyBpZD0icGhvbmUiIHRyYW5zZm9ybT0icm90YXRlKC04IDE3NSAxNDQpIj4KPHJlY3QgeD0iMTUzIiB5PSIxMDgiIHdpZHRoPSIzOCIgaGVpZ2h0PSI3NiIgcng9IjE4IiBmaWxsPSIjNDk4ZWNmIi8+CjxyZWN0IHg9IjE0MyIgeT0iMTEzIiB3aWR0aD0iMzQiIGhlaWdodD0iNjUiIHJ4PSIxNiIgZmlsbD0iIzhiZDRmYiIvPgo8cGF0aCBkPSJNMTUyIDEzOHYtN3EwLTkgOS05IiBzdHJva2U9IiNlY2ZjZmYiIHN0cm9rZS13aWR0aD0iNSIvPgo8L2c+Cjx1c2UgaHJlZj0iI3Bob25lIiB0cmFuc2Zvcm09InRyYW5zbGF0ZSg1NTcpIHNjYWxlKC0xIDEpIi8+CjwhLS0gb3BlbiBib29rIC0tPgo8cGF0aCBkPSJNMTk0IDE4N0wxOTkgMTY5UTI0NCAxNjUgMjc4IDE5M1EzMTAgMTY3IDM1OCAxNjlMMzY0IDE4N0wyNzggMjM1WiIgZmlsbD0iI2ZmZmRmMSIgc3Ryb2tlLXdpZHRoPSIzLjYiLz4KPHBhdGggZmlsbD0iIzU1YjhhMiIgZD0iTTE3OCAxOTFRMTc2IDE4MSAxODggMTgyUTIzMiAxODAgMjc4IDIwMVEzMjYgMTc4IDM3MCAxODJRMzgxIDE4MiAzNzkgMTkzTDM2NiAyNjZRMzY1IDI3NSAzNTYgMjc0UTMxNCAyNjkgMjg1IDI3OUgyNzFRMjM3IDI3MCAyMDAgMjc0UTE5MSAyNzUgMTkwIDI2NloiLz4KPHBhdGggZmlsbD0iIzM3OGQ4MSIgZD0iTTI2OSAxOThRMjc4IDIwMiAyODcgMTk4VjI3OEgyNjlaIiBzdHJva2Utd2lkdGg9IjMuNSIvPgo8cGF0aCBkPSJNMjk3IDIwNVEzMjQgMTk1IDM2MiAxOTRtLTE2NiAwcTI4IDAgNjAgMTEiIHN0cm9rZT0iIzk4ZGZjMiIgc3Ryb2tlLXdpZHRoPSI0Ii8+Cjx1c2UgaHJlZj0iI3N0YXIiIHRyYW5zZm9ybT0idHJhbnNsYXRlKDMyNyAyMzMpIHJvdGF0ZSg5KSBzY2FsZSgxLjEyKSIgZmlsbD0iI2ZmZTc3MyIgc3Ryb2tlLXdpZHRoPSIyLjUiLz4KPHBhdGggaWQ9InBhdyIgZmlsbD0iI2ZmZjhkYiIgZD0iTTE3NCAyMTJRMTkyIDIwMiAyMDMgMjE1UTIxMSAyMjQgMjA3IDIzOVEyMDQgMjU2IDE4NCAyNTJDMTU5IDI0OSAxNTIgMjIyIDE3NCAyMTJaIi8+CjxwYXRoIGlkPSJ0b2UiIGQ9Im0yMDEgMjI1IDcgMW0tNyAxMCA2IDEiIHN0cm9rZS13aWR0aD0iMy4yIi8+CjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDU1Nykgc2NhbGUoLTEgMSkiPjx1c2UgaHJlZj0iI3BhdyIvPjx1c2UgaHJlZj0iI3RvZSIvPjwvZz4KPCEtLSBib29rcyAtLT4KPGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoNDcgMjUxKSIgY29sb3I9IiM1YmI1ZTYiPjx1c2UgaHJlZj0iI2Jvb2siLz48L2c+CjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDE2NiAyMjMpIHNjYWxlKC0uODMgMSkiIGNvbG9yPSIjZmY3OTYyIj48dXNlIGhyZWY9IiNib29rIi8+PC9nPgo8ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSg1MyAyMDMpIHJvdGF0ZSgtNCkgc2NhbGUoLjgxIC44KSIgY29sb3I9IiNmZmI4MzAiPjx1c2UgaHJlZj0iI2Jvb2siLz48L2c+CjxwYXRoIGZpbGw9IiNmZjc5NjIiIHN0cm9rZS13aWR0aD0iMyIgZD0iTTcyIDIxMGgxNHYyNWwtNy02LTcgNloiLz4KPC9zdmc+Cg==","notebook":"data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSIwIDAgNjQgNjQiIGZpbGw9Im5vbmUiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgc3Ryb2tlPSIjMzAyZjQ3IiBzdHJva2Utd2lkdGg9IjMiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI+CjxnIHRyYW5zZm9ybT0icm90YXRlKDkgMzIgMzIpIj4KPHJlY3QgeD0iMTIiIHk9IjciIHdpZHRoPSI0MiIgaGVpZ2h0PSI1MSIgcng9IjYiIGZpbGw9IiNmZmYiLz4KPHJlY3QgeD0iMTIiIHk9IjYiIHdpZHRoPSI0MiIgaGVpZ2h0PSI0NSIgcng9IjUiIGZpbGw9IiM5MmJhZmIiLz4KPHBhdGggZD0iTTggMTZoOU04IDI4aDlNOCA0MGg5IiBzdHJva2Utd2lkdGg9IjQiLz4KPHBhdGggZD0ibTI4IDIxIDEyIDEybS0xMiAwIDEyLTEyIiBzdHJva2Utd2lkdGg9IjQiIHN0cm9rZT0iIzI2MzI0YyIvPgo8cGF0aCBkPSJNNDEgNDZoOHYxNGwtNC0zLTQgM1oiIGZpbGw9IiNmZjc5NjAiIHN0cm9rZS13aWR0aD0iMiIvPjwvZz48L3N2Zz4K","rocket":"data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSIwIDAgMTQ0IDEyOCIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIiBzdHJva2U9IiMyNDM4NTgiIHN0cm9rZS13aWR0aD0iMy44IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiPgo8ZyB0cmFuc2Zvcm09InJvdGF0ZSgzOSA3MyA2MykiPgo8cGF0aCBkPSJNNjMgODdxLTggMTYgMTAgMzcgMTctMTcgMTAtMzciIGZpbGw9IiNmZjliNDYiLz48cGF0aCBkPSJNNjggOTdxMCA5IDUgMTUgNS02IDUtMTUiIGZpbGw9IiNmZmVjN2EiIHN0cm9rZT0ibm9uZSIvPgo8cGF0aCBkPSJNNTUgNTdRMzQgNjkgMzcgOThMNTcgODdIODhMMTA5IDk4UTExMSA3MCA5MSA1NyIgZmlsbD0iI2ZmN2U2MCIvPgo8cmVjdCB4PSI1NiIgeT0iNzgiIHdpZHRoPSIzNCIgaGVpZ2h0PSIxNiIgcng9IjUiIGZpbGw9IiM2OTk1Y2IiLz4KPHBhdGggZD0iTTU1IDg0UTM5IDMxIDczIDJRMTA3IDMxIDkxIDg0WiIgZmlsbD0iI2ZmZmVmNyIvPgo8cGF0aCBkPSJNNzkgMTVROTUgMzggODIgODJIODlRMTAwIDQyIDc5IDE1IiBmaWxsPSIjYzZlM2ZhIiBzdHJva2U9Im5vbmUiLz4KPHBhdGggZD0iTTU1IDI5UTYwIDEzIDczIDJRODYgMTQgOTEgMjlaIiBmaWxsPSIjZmY3OTVhIi8+CjxjaXJjbGUgY3g9IjczIiBjeT0iNTIiIHI9IjEyLjUiIGZpbGw9IiM2M2JmZmYiLz4KPHBhdGggZD0ibTY4IDUxcTEtNCA1LTQiIHN0cm9rZT0id2hpdGUiLz4KPHBhdGggZD0iTTczIDc2djE1Ii8+CjwvZz4KPHBhdGggZD0iTTM3IDI5cTMgMTEgMTIgMTItMTAgMy0xMiAxMy0yLTExLTEyLTEzIDExLTEgMTItMTJaTTExMiA4NnExIDggOCA5LTcgMS04IDktMi04LTgtOSA2LTEgOC05WiIgZmlsbD0iI2ZmZGI2OSIgc3Ryb2tlLXdpZHRoPSIyLjciLz4KPHBhdGggZD0iTTE4IDkzIDI5IDgwbTM0IDM0IDgtMTFtLTE3LTc5IDYtN201NCA0OCAxMS0xIiBzdHJva2U9IiM3MWE5ZTMiIHN0cm9rZS13aWR0aD0iNC4yIi8+Cjwvc3ZnPgo=","sprout":"data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSIwIDAgMTQ0IDEyOCIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIiBzdHJva2U9IiMyNjQzMzMiIHN0cm9rZS13aWR0aD0iMy44IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiPgo8ZWxsaXBzZSBjeD0iNzUiIGN5PSIxMTQiIHJ4PSI0NiIgcnk9IjYiIGZpbGw9IiM1MmJlOGEiIG9wYWNpdHk9Ii4yMyIgc3Ryb2tlPSJub25lIi8+CjxwYXRoIGZpbGw9IiM2YWQzOTYiIGQ9Ik03MyA1OVE3MSAxNyAxMTUgMTRRMTIxIDU2IDczIDU5WiIvPgo8cGF0aCBmaWxsPSIjYTVlMzc0IiBkPSJNNzEgNjFRNjkgMjUgMjMgMzBRMjggNjcgNzEgNjFaIi8+CjxwYXRoIGQ9Ik03MSA3NFE2OSA1MyA5OSAzMU03MSA2NVE2NSA1MyA0MiA0MyIvPgo8cGF0aCBkPSJNNDEgNzZIMTA2TDk5IDEwN1E5OCAxMTQgOTAgMTE0SDU3UTUwIDExNCA0OSAxMDdaIiBmaWxsPSIjZmRhNTY1Ii8+CjxwYXRoIGQ9Ik00NCA3OUgxMDNMMTAxIDg4SDQ2IiBzdHJva2U9Im5vbmUiIGZpbGw9IiNmNTgyNDkiLz4KPHJlY3QgeD0iMzYiIHk9IjY3IiB3aWR0aD0iNzUiIGhlaWdodD0iMTUiIHJ4PSI2IiBmaWxsPSIjZmZjMTg0Ii8+CjxwYXRoIGQ9Ik00NSA3NGgxMW0tMTUtMzcgNiAxbTUzLTE0IDctMyIgc3Ryb2tlPSIjZmZmN2NiIiBzdHJva2Utd2lkdGg9IjQiLz4KPHBhdGggZD0iTTYxIDk0djJtMjUtMnYybS0xOCAycTUgNyAxMSAwIi8+CjxwYXRoIHN0cm9rZS13aWR0aD0iMi42IiBmaWxsPSIjZmZmNmE0IiBkPSJNMTE3IDQ4cTEgMTAgOSAxMS04IDEtOSAxMS0yLTEwLTktMTEgNy0xIDktMTFaIi8+CjxwYXRoIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlPSIjNTdiOTg3IiBkPSJtNjMgMjgtMy04bTExIDYgMy0xME0yNyA2OGwtNyAxbTktOC02LTQiLz4KPC9zdmc+Cg=="};
+'use strict'
+const $ = sel => document.querySelector(sel)
+const paths = {
+ home:'<path d="M3 10 12 3l9 7v9q0 2-2 2h-5v-7h-4v7H5q-2 0-2-2Z"/>',
+ book:'<path d="M12 6Q7 3 2 5v14q5-2 10 1 5-3 10-1V5q-5-2-10 1v14"/>',
+ pen:'<path d="m4 15 12-12q1-1 2 0l3 3q1 1 0 2L9 20l-6 1Zm10-10 5 5M4 15l5 5m4 0h8"/>',
+ errors:'<rect x="5" y="3" width="16" height="18" rx="3"/><path d="M3 8h4m-4 8h4m4-6 5 5m0-5-5 5"/>',
+ report:'<path d="M5 19v-6m7 6V5m7 14V9" stroke-width="3.4"/>',
+ arrow:'<path d="M4 12h16m-7-7 7 7-7 7"/>',
+ back:'<path d="M20 12H4m7 7-7-7 7-7"/>',
+ next:'<path d="m9 6 6 6-6 6"/>',
+ down:'<path d="m6 9 6 6 6-6"/>',
+ clock:'<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>',
+ check:'<path d="m4 12 5 5L20 6"/>',
+ close:'<path d="m6 6 12 12M6 18 18 6"/>',
+ speaker:'<path d="M3 9h4l5-5v16l-5-5H3ZM16 8q4 4 0 8m3-11q7 7 0 14"/>',
+ flame:'<path d="M11 2c0 6-8 8-7 13a8 8 0 1 0 16-2q0-3-2-6 0 4-2 4 1-6-5-9Z" stroke="#f56325" fill="#ff7f36"/><path d="M12 12c0 3-4 4-3 7q3 4 6 0c1-2-1-5-3-7" fill="#ffe471" stroke="none"/>',
+ idea:'<path d="M9 18c0-4-4-4-4-9a7 7 0 0 1 14 0c0 5-4 5-4 9Zm1 3h4"/>',
+ retry:'<path d="M4 10a8 8 0 1 1 1 7M4 4v6h6"/>'
+}
+const icon = (name,size=21)=>`<svg width="${size}" height="${size}" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" aria-hidden="true">${paths[name]}</svg>`
+const pic = name=>window.pics?.[name] || 'art/'+name+'.svg'
+const img = (name,cls='')=>`<img class="${cls}" src="${pic(name)}" alt="">`
+const tracks = [
+ ['基础英语','核心词汇与句型','sprout',basic],
+ ['进阶英语','语法与阅读理解','rocket',advanced],
+ ['日常英语','生活场景对话','coffee',daily],
+ ['商务精英','职场沟通与谈判','case',business]
+].map(([name,desc,art,lessons],i)=>({name,desc,art,lessons,i}))
+const nav = [['home','首页','home'],['courses','课程','book'],['practice','练习','pen'],['errors','错题本','errors'],['report','学习报告','report']]
+const bank={}
+function register(id,q,m,l) {
+ bank[id]={...q,id,m,l}
+ return id
+}
+const testIds = placement.map((q,i)=>register('p'+i,q,q.m))
+tracks.forEach(({lessons,i})=>lessons.forEach((lesson,j)=>{
+ for(const k of ['quiz','exam']) lesson[k+'Ids']=lesson[k].map((q,n)=>register(k+i+j+n,q,i,j))
+}))
+const storeKey='miaoxue-v1'
+let state={done:{},wrong:{},mastered:{},sessions:{},cards:{},days:[],history:[],name:'英语学习者'}
+try{Object.assign(state,JSON.parse(localStorage.getItem(storeKey)))}catch{}
+let toastTimer
+function toast(msg){
+ $('#toast').textContent=msg
+ $('#toast').classList.add('show')
+ clearTimeout(toastTimer)
+ toastTimer=setTimeout(()=>$('#toast').classList.remove('show'),2600)
+}
+function save(){
+ try{localStorage.setItem(storeKey,JSON.stringify(state))}
+ catch{toast('当前浏览器无法保存记录，请在普通浏览模式下打开。')}
+}
+function dateKey(d=new Date()){
+ return [d.getFullYear(),String(d.getMonth()+1).padStart(2,'0'),String(d.getDate()).padStart(2,'0')].join('-')
+}
+function markDay(){
+ const day=dateKey()
+ if(!state.days.includes(day)) state.days.push(day)
+}
+function streak(){
+ const d=new Date()
+ if(!state.days.includes(dateKey(d))) d.setDate(d.getDate()-1)
+ let n=0
+ while(state.days.includes(dateKey(d))){n++;d.setDate(d.getDate()-1)}
+ return n
+}
+const esc=s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;')
+const progress=m=>tracks[m].lessons.filter((_,l)=>state.done[m+'-'+l]!==undefined).length
+const wrongCount=()=>Object.keys(state.wrong).length
+const pct=(n,d)=>d?Math.round(n/d*100):0
+const meter=(n,d)=>`<div class="meter"><i style="width:${pct(n,d)}%"></i></div>`
+const go=route=>{if(location.hash==='#'+route)render();else location.hash=route}
+const link=(url,content,cls='')=>`<a href="#${url}" class="${cls}">${content}</a>`
+const btn=(action,content,cls='primary')=>`<button type="button" data-act="${action}" class="${cls}">${content}</button>`
+const next=icon('next',19)
+const arrow=icon('arrow')
+const heading=(title,side='')=>`<div class="heading"><h2>${title}</h2>${side}</div>`
+const testButton=()=>link('quiz/test',(state.sessions.test?'继续测试':state.test?'重新测试':'开始测试')+arrow,'primary')
+function header(active){
+ return `<header><div class="wrap bar">
+ ${link('home',img('cat')+'喵学英语','brand')}
+ <nav>${nav.map(([route,label,i])=>link(route,icon(i)+label,active===route?'active':'')).join('')}</nav>
+ <div class="user">${link('report',icon('flame',23)+streak()+' 天','streak')}
+ <button type="button" aria-label="个人信息" data-act="user">${img('avatar')}</button></div>
+ </div></header>`
+}
+function page(active,html,cls=''){
+ return header(active)+`<main class="wrap ${cls}">${html}</main>`
+}
+function hero(){
+ const m=state.last??state.test?.rec
+ const t=tracks[m]
+ const l=state.lastLesson??t?.lessons.findIndex((_,i)=>state.done[m+'-'+i]===undefined)
+ const resume=!!t&&!state.sessions.test
+ const title=resume?(l===-1?'检验你的学习成果':t.lessons[l].title):'测测你的英语水平'
+ const sub=resume?t.name+' · '+(l===-1?'课程已完成，试试阶段测评吧':'第 '+(l+1)+' 课　'+t.lessons[l].en):'完成 12 道题，<wbr>找到适合你的学习起点'
+ const action=resume?(l===-1?link('quiz/exam-'+m,'阶段测评'+arrow,'primary'):link('lesson/'+m+'/'+l,(state.last!=null?'继续学习':'开始学习')+arrow,'primary')):testButton()
+ return `<section class="hero">
+ <div class="copy"><h1>${title}<svg viewBox="0 0 36 39" fill="none" stroke="#ff9639" stroke-linecap="round" stroke-width="5"><path d="m4 15 3-12m6 17 11-10m-6 21 13-2"/></svg></h1>
+ <p>${sub}</p>
+ <div class="actions">${action}${resume?link('quiz/test','重新测试','retest'):'<span>'+icon('clock',18)+'约 3 分钟</span>'}</div></div>
+ <svg class="trail" viewBox="0 0 260 134" fill="none" stroke="#eda249" stroke-width="2.2" stroke-linejoin="round"><path d="M1 117q66 12 101-51c25-45-34-43-21-7s79 22 109-21" stroke-dasharray="6 6"/><path d="m173 35 66-25-30 51-12-19-7 10-2-14Z" fill="#fffdf6"/><path d="m188 38 51-28-42 32-7 10Z" fill="#ffcc71"/></svg>
+ ${img('hero','heroArt')}</section>`
+}
+function courseTiles(){
+ return `<div class="courses">${tracks.map(t=>{
+ const count=progress(t.i)
+ return link('course/'+t.i,`<h3>${t.name}</h3><p>${t.desc}</p>${img(t.art)}
+ <div class="completion">${meter(count,8)}<span>${count} / 8 课</span></div>`,'tile t'+t.i)
+ }).join('')}</div>`
+}
+function practiceTiles(){
+ const practiced=state.history.some(s=>s.kind==='daily'&&s.day===dateKey())
+ return `<div class="tools">${[
+ ['quiz/daily','calendar','每日一练',state.sessions.daily?'继续今天的练习':practiced?'今日已完成，再练一组':'5 题快速练习'],
+ ['exams','cup','阶段测评','检验学习成果'],
+ ['errors','notebook','错题回顾',wrongCount()+' 道待复习']
+ ].map(([url,art,title,desc])=>link(url,img(art)+`<div><h3>${title}</h3><p>${desc}</p></div>${next}`,'tool panel')).join('')}</div>`
+}
+function home(){
+ return page('home',hero()+heading('课程学习',link('courses','全部课程'+next,'more'))+courseTiles()+heading('练习中心')+practiceTiles(),'dashboard')
+}
+function pageTitle(title,back='home'){
+ return `<div class="top">${link(back,icon('back',24),'round" aria-label="返回')}<h1>${title}</h1></div>`
+}
+function courses(){
+ return page('courses',pageTitle('全部课程')+courseTiles()+heading('选课指南')+
+ `<div class="panel row"><div><h3>${state.test?'建议从「'+tracks[state.test.rec].name+'」开始':'还不知道从哪里开始？'}</h3>
+ <p>${state.test?'水平测试答对 '+state.test.correct+' / 12 题':'用 3 分钟了解自己的英语水平'}</p></div>${testButton()}</div>`+
+ heading('课程目录')+tabs('courses',params[1]||0)+lessons(Number(params[1])||0))
+}
+function tabs(base,m){
+ return `<div class="tabs">${tracks.map(t=>link(base+'/'+t.i,t.name,t.i===+m?'chosen':'')).join('')}</div>`
+}
+function lessons(m,practice=false){
+ const t=tracks[m]
+ return `<div class="list">${t.lessons.map((l,i)=>{
+ const key=m+'-'+i
+ const done=state.done[key]!==undefined
+ const started=state.sessions['lesson-'+key]||(!practice&&state.cards[key]!=null)
+ return link((practice?'quiz/lesson-'+key:'lesson/'+m+'/'+i),`<span class="num t${m}">${String(i+1).padStart(2,'0')}</span>
+ <div><h3>${l.title}</h3><p>${l.en}</p></div>
+ <span class="status ${done?'green':''}">${done?icon('check',17)+' '+state.done[key]+' 分':started?'继续':practice?'练习':'学习'}</span>${next}`,'row panel')
+ }).join('')}</div>`
+}
+function course(m){
+ const t=tracks[m]
+ return page('courses',pageTitle(t.name,'courses')+`<div class="banner t${m}">
+ ${img(t.art)}<div><h2>${t.desc}</h2><p>已完成 ${progress(m)} / 8 课</p>${meter(progress(m),8)}</div></div>`+heading('课程目录')+lessons(m)+examRow(t),'narrow')
+}
+function examRow(t){
+ const id='exam-'+t.i
+ const last=state.history.find(h=>h.key===id)
+ return link('quiz/'+id,img('cup')+`<div><h3>${t.name} · 阶段测评</h3><p>16 题 · ${last?'最近 '+last.score+' 分':'约 8 分钟'}</p></div><span class="status">${state.sessions[id]?'继续测评':'开始测评'}</span>${next}`,'row panel exam')
+}
+function practice(m){
+ return page('practice',pageTitle('练习中心')+practiceTiles()+heading('随堂练习')+tabs('practice',m)+lessons(m,true))
+}
+function exams(){
+ return page('practice',pageTitle('阶段测评','practice')+'<p class="hint">每个板块有 16 道独立考题，全部提交后查看评分与解析。</p><div class="list">'+tracks.map(examRow).join('')+'</div>','narrow')
+}
+function studyShell(title,back,step,len,body){
+ return `<main class="study"><div class="studyTop">${link(back,icon('close',25),'round" aria-label="退出')}<strong>${title}</strong><span>${step} / ${len}</span></div>${meter(step,len)}${body}</main>`
+}
+function lesson(m,l){
+ const t=tracks[m],unit=t.lessons[l],key=m+'-'+l
+ const index=state.cards[key]??0,c=unit.cards[index]
+ state.cards[key]=index
+ state.last=m;state.lastLesson=l
+ save()
+ return studyShell(t.name+' · 第 '+(l+1)+' 课','course/'+m,index+1,3,
+ `<div class="studyTitle"><h1>${unit.title}</h1><p>${unit.en}</p></div>
+ <div class="panel flash"><button aria-label="朗读例句" class="speaker" data-act="speak">${icon('speaker',26)}</button>
+ <h2 lang="en">${c.en}</h2><p>${c.zh}</p>
+ <div class="tip"><b>${icon('idea')}用法讲解</b>${c.tip}</div></div>
+ <div class="actions foot">${index?btn('card:-1','上一句','secondary'):''}
+ ${index===2?link('quiz/lesson-'+key,'随堂练习'+arrow,'primary'):btn('card:1','下一句'+arrow)}</div>`)
+}
+function shuffle(arr){
+ const copy=[...arr]
+ for(let i=copy.length-1;i>0;i--){
+  const j=Math.floor(Math.random()*(i+1))
+  ;[copy[i],copy[j]]=[copy[j],copy[i]]
+ }
+ return copy
+}
+function makeSession(key){
+ let [kind,m,l]=key.split('-')
+ let ids,title,exit='home'
+ const t=tracks[m]
+ switch(kind){
+  case 'test':ids=testIds;title='英语水平测试';break
+  case 'lesson':ids=t.lessons[l].quizIds;title='随堂练习';exit='course/'+m;break
+  case 'exam':ids=shuffle(t.lessons.flatMap(u=>u.examIds));title=t.name+' · 阶段测评';exit='exams';break
+  case 'daily':
+   m=state.last??state.test?.rec
+   ids=shuffle((m==null?tracks:[tracks[m]]).flatMap(x=>x.lessons.flatMap(u=>u.quizIds))).slice(0,5)
+   title='每日一练';exit='practice';break
+  case 'review':
+   ids=shuffle(Object.keys(state.wrong).filter(id=>m==null||+m===bank[id].m))
+   title='错题重练';exit='errors';break
+  default:throw Error('No session')
+ }
+ return {kind,key,m,l,title,ids,exit,answers:[],day:dateKey()}
+}
+const isAssessment=s=>s.kind==='test'||s.kind==='exam'
+function quiz(key){
+ let s=state.sessions[key]
+ if(!s) s=makeSession(key)
+ if(!s.ids.length) return errors()
+ state.sessions[key]=s
+ save()
+ const n=s.answers.length
+ const q=bank[s.ids[n]]
+ const chosen=s.choice!=null, checked=s.checked
+ const correct=s.choice===q.answer
+ const last=n===s.ids.length-1
+ const action=isAssessment(s)?(last?'提交试卷':'下一题'):checked?(last?'查看成绩':'下一题'):'确认答案'
+ return studyShell(s.title,s.exit,n+1,s.ids.length,`
+ <div class="question">
+ <span class="tag">${isAssessment(s)?'单选题':tracks[q.m].name}</span>
+ <h2>${esc(q.q)}</h2>
+ <div class="options">${q.options.map((o,i)=>{
+ const selected=i===s.choice
+ const mark=checked?(i===q.answer?'right':selected?'wrong':''):selected?'selected':''
+ return `<button data-act="pick:${i}" aria-pressed="${selected}" ${checked?'disabled':''} class="option ${mark}">
+ <b>${'ABCD'[i]}</b><span>${esc(o)}</span>${checked&&(selected||i===q.answer)?icon(i===q.answer?'check':'close'):''}</button>`
+ }).join('')}</div>
+ ${checked?`<div class="feedback ${correct?'good':''}"><b>${icon(correct?'check':'close')}${correct?'答对了！':'正确答案是 '+ 'ABCD'[q.answer]}</b>${esc(q.why)}</div>`:''}
+ </div><div class="actions foot">${isAssessment(s)&&n?btn('prev','上一题','secondary'):''}<button class="primary" data-act="next" ${chosen?'':'disabled'}>${action}${arrow}</button></div>`)
+}
+function record(s,id,choice){
+ const q=bank[id]
+ if(choice!==q.answer){
+  state.wrong[id]={choice,day:dateKey(),times:(state.wrong[id]?.times||0)+1}
+  delete state.mastered[id]
+ }else if(s.kind==='review'&&state.wrong[id]){
+  state.mastered[id]=state.wrong[id]
+  delete state.wrong[id]
+ }
+}
+function finish(s){
+ const {key,kind,ids,answers,m,l}=s
+ s.day=dateKey()
+ s.groups=tracks.map(()=>0)
+ s.correct=0
+ ids.forEach((id,i)=>{
+  const q=bank[id]
+  if(isAssessment(s))record(s,id,answers[i])
+  if(answers[i]===q.answer){s.correct++;s.groups[q.m]++}
+ })
+ s.score=pct(s.correct,ids.length)
+ s.uid=Date.now()
+ if(kind==='test'){
+  s.rec=s.groups.findIndex(n=>n<2)
+  if(s.rec<0)s.rec=3
+  state.test=s
+  delete state.last;delete state.lastLesson
+ }
+ if(kind==='lesson'){
+  state.done[m+'-'+l]=s.score
+  delete state.cards[m+'-'+l]
+  state.last=+m;delete state.lastLesson
+ }
+ delete state.sessions[key]
+ state.history.unshift(s)
+ state.history.length=Math.min(state.history.length,120)
+ save()
+ location.replace('#result/'+s.uid)
+}
+function advance(s){
+ if(s.choice==null)return
+ markDay()
+ if(!isAssessment(s)&&!s.checked){
+  s.checked=true
+  record(s,s.ids[s.answers.length],s.choice)
+  save()
+  render(false)
+  $('.foot').scrollIntoView({block:'nearest',behavior:'smooth'})
+  return
+ }
+ s.answers.push(s.choice)
+ delete s.choice
+ delete s.checked
+ if(s.answers.length===s.ids.length)finish(s)
+ else{save();render()}
+}
+function analysisRow(id,choice){
+ const q=bank[id]
+ return `<details class="panel"><summary><span class="tag ${choice===q.answer?'greenTag':'redTag'}">${choice===q.answer?'正确':'错误'}</span><strong>${esc(q.q)}</strong>${next}</summary>${explain(q,choice)}</details>`
+}
+function explain(q,choice){
+ return `<div class="explain">${choice!==q.answer?'<p class="red">你的答案　'+esc(q.options[choice])+'</p>':''}
+ <p class="green">正确答案　${esc(q.options[q.answer])}</p>
+ <div>${esc(q.why)}</div>
+ ${q.l!=null?link('lesson/'+q.m+'/'+q.l,'回顾本课'+next,'more'):''}</div>`
+}
+function result(uid){
+ const s=state.history.find(item=>item.uid==uid)|| (state.test?.uid==uid?state.test:null)
+ if(!s) return report()
+ const {score,kind,correct,m,l,rec}=s
+ const t=tracks[rec??m]
+ let sub=score===100?'全部答对，掌握得很好！':score>=80?'表现不错，再看看错题吧。':'看看下面的解析，巩固薄弱知识点。'
+ let action=link('quiz/'+s.key,'再练一次','primary')
+ let note=''
+ if(kind==='test'){
+  sub='推荐从「'+t.name+'」开始'
+  note=`<div class="groups">${tracks.map(x=>`<div>${x.name}<b>${s.groups[x.i]} / 3</b></div>`).join('')}</div>
+  <p>${s.groups[rec]<2?t.name+'答对 '+s.groups[rec]+' 题，建议先练习'+t.desc+'。':'每组都答对了至少 2 题，可以挑战职场沟通与谈判。'}</p>`
+  action=link('course/'+rec,'开始学习'+arrow,'primary')
+ }else if(kind==='lesson'){
+  action=score<67?link('lesson/'+m+'/'+l,'复习本课'+arrow,'primary'):+l===7?link('quiz/exam-'+m,'阶段测评'+arrow,'primary'):link('lesson/'+m+'/'+(+l+1),'下一课'+arrow,'primary')
+ }else if(kind==='exam'){
+  note=`<div class="scoreList">${t.lessons.map((unit,i)=>{
+   const n=s.ids.filter((id,j)=>bank[id].l===i&&bank[id].answer===s.answers[j]).length
+   return link('lesson/'+m+'/'+i,unit.title+'<b>'+n+' / 2</b>'+next)
+  }).join('')}</div>`
+  action=link('course/'+m,'回到课程','primary')
+ }else if(kind==='review'){
+  sub='本次答对 '+correct+' 题，已掌握的题目可以在错题本里查看。'
+  action=link('errors','回到错题本','primary')
+ }
+ return page('report',pageTitle(s.title+'结果',s.exit)+`<div class="result panel">
+ <div class="score">${score}<small> 分</small></div><p>答对 ${correct} / ${s.ids.length} 题</p><h2>${sub}</h2>
+ ${note}<div class="actions">${action}${kind==='test'?testButton():link('report','学习报告','secondary')}</div></div>
+ ${heading('答题解析')}<div class="list">${s.ids.map((id,i)=>analysisRow(id,s.answers[i])).join('')}</div>`,'narrow')
+}
+function errors(mode='wrong'){
+ const data=mode==='mastered'?state.mastered:state.wrong
+ const ids=Object.keys(data).reverse()
+ const resume=state.sessions.review
+ return page('errors',pageTitle('错题本')+`<div class="tabs switch">
+ ${link('errors','待复习 '+wrongCount(),mode==='wrong'?'chosen':'')}${link('errors/mastered','已掌握 '+Object.keys(state.mastered).length,mode==='mastered'?'chosen':'')}</div>
+ ${mode==='wrong'&&(ids.length||resume)?link('quiz/review',(resume?'继续重练':'错题重练')+arrow,'primary wide'):''}
+ ${ids.length?`<div class="list">${ids.map(id=>{
+ const q=bank[id],w=data[id]
+ return `<details class="panel error"><summary><div><span class="tag">${tracks[q.m].name}</span><small>${w.day} · 错 ${w.times} 次</small><h3>${esc(q.q)}</h3></div>${next}</summary>${explain(q,w.choice)}</details>`
+ }).join('')}</div>`:
+ `<div class="empty panel">${img('notebook')}<h2>${mode==='wrong'?'暂无待复习的错题':'还没有已掌握的错题'}</h2><p>${mode==='wrong'?'测试和练习中答错的题会自动收录到这里。':'在错题重练中答对的题会移到这里。'}</p>${link('practice','去练习'+arrow,'primary')}</div>`}`,'narrow')
+}
+function report(){
+ const hist=state.history
+ const total=hist.reduce((n,s)=>n+s.ids.length,0)
+ const test=state.test
+ return page('report',pageTitle('学习报告')+`<div class="panel result stats"><h2>${esc(state.name)}</h2>
+ <div class="groups"><div>连续学习<b>${streak()} 天</b></div><div>已完成<b>${Object.keys(state.done).length} 课</b></div><div>已答题<b>${total} 题</b></div><div>正确率<b>${total?pct(hist.reduce((n,s)=>n+s.correct,0),total)+'%':'—'}</b></div></div></div>
+ <div class="row panel"><div><h3>英语水平测试</h3><p>${test?link('result/'+test.uid,'推荐课程 · '+tracks[test.rec].name+next,'more'):'找到合适的学习起点'}</p></div>${testButton()}</div>
+ ${heading('阶段评分',link('exams','去测评'+next,'more'))}
+ <div class="panel grades">${tracks.map(t=>{
+ const exam=hist.find(h=>h.key==='exam-'+t.i)
+ return link(exam?'result/'+exam.uid:'quiz/exam-'+t.i,`${img(t.art)}<b>${t.name}</b><span>${exam?exam.score+' 分':'未测评'}</span>${next}`)
+ }).join('')}</div>${heading('最近记录')}<div class="list">
+ ${hist.length?hist.map(s=>link('result/'+s.uid,`<div><h3>${s.kind==='lesson'?tracks[s.m].lessons[s.l].title:s.title}</h3><p>${s.day} · 答对 ${s.correct} / ${s.ids.length} 题</p></div><b class="status">${s.score} 分</b>${next}`,'row panel')).join(''):'<div class="empty panel">完成一次测试或练习后，就能在这里查看成绩。</div>'}</div>
+ <p class="hint">答题统计与成绩记录取最近 120 次已完成的测试和练习。学习记录保存在当前浏览器中。</p>`,'narrow')
+}
+let params
+function render(reset=true){
+ if(window.speechSynthesis) speechSynthesis.cancel()
+ if($('#modal').open)$('#modal').close()
+ params=location.hash.slice(1).split('/')
+ const [route,a,b]=params
+ const views={home,courses,practice:()=>practice(Number(a)||0),exams,course:()=>course(+a),lesson:()=>lesson(+a,+b),errors:()=>errors(a),quiz:()=>quiz(a),report,result:()=>result(a)}
+ try{$('#app').innerHTML=(Object.hasOwn(views,route)?views[route]:home)()}
+ catch(e){console.error(e);$('#app').innerHTML=home()}
+ if(reset)window.scrollTo(0,0)
+}
+function profile(){
+ $('#modal').innerHTML=`<form><h2>个人信息</h2>${img('avatar')}
+ <label>昵称<input maxlength="14" name="nickname" value="${esc(state.name)}" required></label>
+ <p>学习进度和错题保存在当前浏览器中。</p><div class="actions">${btn('cancel','取消','secondary')}<button class="primary">保存</button></div></form>`
+ $('#modal').showModal()
+}
+$('#modal').onsubmit=e=>{
+ e.preventDefault()
+ state.name=e.target.nickname.value.trim()||'英语学习者'
+ save()
+ render(false)
+}
+document.addEventListener('click',e=>{
+ const target=e.target.closest('[data-act]')
+ if(!target)return
+ const [act,value]=target.dataset.act.split(':')
+ const [,a,b]=params,key=a+'-'+b,s=state.sessions[a]
+ switch(act){
+ case 'user':profile();break
+ case 'cancel':$('#modal').close();break
+ case 'card':
+  markDay()
+  state.cards[key]+=Number(value)
+  save();render();break
+ case 'speak':{
+  if(!window.speechSynthesis){toast('当前浏览器不支持朗读');return}
+  speechSynthesis.cancel()
+  const voice=new SpeechSynthesisUtterance(tracks[a].lessons[b].cards[state.cards[key]].en)
+  voice.lang='en-US'
+  voice.rate=0.87
+  voice.onstart=()=>target.classList.add('playing')
+  voice.onend=()=>target.classList.remove('playing')
+  voice.onerror=event=>{
+   target.classList.remove('playing')
+   if(!['canceled','interrupted'].includes(event.error))toast('未能朗读，请检查设备的英语语音包。')
+  }
+  speechSynthesis.speak(voice)
+  break
+ }
+ case 'pick':
+  if(!s.checked){s.choice=+value;save();render(false)}
+  break
+ case 'prev':
+  s.choice=s.answers.pop()
+  save();render();break
+ case 'next':advance(s);break
+ }
+})
+window.addEventListener('hashchange',()=>render())
+render()
+</script>
+</body>
+</html>
